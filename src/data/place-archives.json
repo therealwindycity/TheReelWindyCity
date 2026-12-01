@@ -1,7 +1,7 @@
 {
   "owner": "therealwindycity",
   "volumeSize": 250,
-  "generatedAt": "2026-11-29T21:56:28.636Z",
+  "generatedAt": "2026-12-01T05:01:31.333Z",
   "places": [
     {
       "id": "afton",
@@ -1212,20 +1212,8 @@
       "sourceUrl": "https://www.niobraracounty.org/",
       "documents": [
         {
-          "name": "NC%20Plan-Zone%20Regs%20For%20Public%20Review%2011-13-26.pdf",
-          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/NC%20Plan-Zone%20Regs%20For%20Public%20Review%2011-13-26.pdf",
-          "volume": 1,
-          "repo": "civic-wy-county-niobrara"
-        },
-        {
-          "name": "NC%20P%20and%20Z%20Forms%20for%20Public%20Review.pdf",
-          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/NC%20P%20and%20Z%20Forms%20for%20Public%20Review.pdf",
-          "volume": 1,
-          "repo": "civic-wy-county-niobrara"
-        },
-        {
-          "name": "Planning%20and%20Zoning%20Fees%202026%20-%20for%20public%20review.pdf",
-          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/Planning%20and%20Zoning%20Fees%202026%20-%20for%20public%20review.pdf",
+          "name": "NOTICE_OF_PLANNING_COMMISSION_PUBLIC_HEARING.pdf",
+          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/NOTICE_OF_PLANNING_COMMISSION_PUBLIC_HEARING.pdf",
           "volume": 1,
           "repo": "civic-wy-county-niobrara"
         },
@@ -1262,6 +1250,24 @@
         {
           "name": "2026%20Planning%20and%20Zoning%20Dates.pdf",
           "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/2026%20Planning%20and%20Zoning%20Dates.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-niobrara"
+        },
+        {
+          "name": "NC_Plan_Zone_Regs_For_Public_Review_11_13_26.pdf",
+          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/NC_Plan_Zone_Regs_For_Public_Review_11_13_26.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-niobrara"
+        },
+        {
+          "name": "NC_P&Z_Forms_for_Public_Review.pdf",
+          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/NC_P&Z_Forms_for_Public_Review.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-niobrara"
+        },
+        {
+          "name": "P&Z_Fees_2026_for_public_review.pdf",
+          "sourceUrl": "https://www.niobraracounty.org/_departments/_planning_and_zoning/_pdfs/2026/P&Z_Fees_2026_for_public_review.pdf",
           "volume": 1,
           "repo": "civic-wy-county-niobrara"
         }
