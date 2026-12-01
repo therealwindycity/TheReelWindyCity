@@ -1,7 +1,7 @@
 {
   "version": 1,
   "ok": true,
-  "discoveredAt": "2026-11-30T15:53:03.930Z",
+  "discoveredAt": "2026-12-01T07:07:26.250Z",
   "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
   "meetings": [
     {
@@ -9,14 +9,14 @@
       "bodyLabel": "Name, Public Services Committee",
       "date": "date, dec 7, 2026",
       "time": "12:00",
-      "agendaUrl": ""
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1461&view_id=5"
     },
     {
       "body": "name-finance-committee",
       "bodyLabel": "Name, Finance Committee",
       "date": "date, dec 8, 2026",
       "time": "12:00",
-      "agendaUrl": ""
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1462&view_id=5"
     }
   ]
 }
