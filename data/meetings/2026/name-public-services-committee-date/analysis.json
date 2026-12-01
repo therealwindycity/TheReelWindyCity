@@ -1,0 +1,60 @@
+{
+  "meetingId": "name-public-services-committee-date",
+  "generatedAt": "2026-12-01T07:09:01.019Z",
+  "generatedBy": [
+    "rules-v1",
+    "llm-v1"
+  ],
+  "summary": {
+    "items": 4,
+    "findings": 2,
+    "bySeverity": {
+      "act": 1,
+      "watch": 1,
+      "info": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "final-reading",
+      "severity": "act",
+      "title": "Ordinance on final (3rd) reading — last scheduled opportunity for input",
+      "detail": "Third reading is typically the passage vote. Public comment after this point is drastically less effective; this is the last agenda step where input can change the outcome.",
+      "itemNumbers": [
+        "8",
+        "10"
+      ],
+      "kind": "Ordinance · 3rd reading",
+      "evidence": [
+        {
+          "quote": "8. ORDINANCE – 3rd READING – Creating Sections 1.1.8, 1.1.9, and 5.8.9; and amending Sections 1.4.3, 4.5.3, and 4.5.4 of the Unified Development Code to clarify requirements around establishing uses, including expectatio",
+          "page": 1
+        },
+        {
+          "quote": "10. ORDINANCE – 3rd READING – Amending Sections 1.4.3, 1.4.4, and 5.1.4 and creating Section 5.7.14 of the Cheyenne Unified Development Code to create definitions and establish use allowances for power generation facilit",
+          "page": 1
+        }
+      ],
+      "citation": "Posted agenda, item(s) 8, 10",
+      "generatedBy": "rules-v1"
+    },
+    {
+      "id": "second-reading",
+      "severity": "watch",
+      "title": "Ordinance on 2nd reading — text can still be amended",
+      "detail": "Second reading is where amendments are still routine; track the final language here.",
+      "itemNumbers": [
+        "13"
+      ],
+      "kind": "Ordinance · 2nd reading",
+      "evidence": [
+        {
+          "quote": "13. ORDINANCE – 2nd READING – Amending Section 2.04.140, Rules of Order – Modification-Suspension of Rules, of Chapter 2.04, Mayor and City Council, of Title 2, Administration and Personell, of the Municipal Code of the ",
+          "page": 1
+        }
+      ],
+      "citation": "Posted name-public-services-committee-date agenda, item 13, page 1",
+      "generatedBy": "rules-v1"
+    }
+  ]
+}
