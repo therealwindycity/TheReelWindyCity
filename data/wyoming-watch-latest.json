@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-01T03:51:54.077Z",
+  "checkedAt": "2026-12-02T13:11:01.873Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
-  "succeeded": 25,
-  "warnings": 6,
+  "succeeded": 24,
+  "warnings": 7,
   "recorded": 91,
   "delegated": 1,
-  "changed": true,
-  "structural": 2,
+  "changed": false,
+  "structural": 3,
   "results": [
     {
       "id": "county-albany",
@@ -1170,8 +1170,8 @@
       "status": 200,
       "finalUrl": "https://cityoflaramie.org/AgendaCenter",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "5727efb49234eb8cd41b19af7b51051e1a6b1c00063482d7390cf0f7a4f16a0d",
       "records": 536
@@ -1591,14 +1591,13 @@
       "mode": "parse",
       "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "fetched": true,
-      "status": 200,
-      "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
-      "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
-      "structural": false,
-      "contentHash": "da0c87779f6629c518dc2fc3ac190523e3c111461b53e0c525f89e3413f1ee1c",
-      "records": 8
+      "changed": null,
+      "structural": true,
+      "reason": "ENO_ROWS",
+      "error": "AgendaQuick had no dated agenda or minutes rows for the pinned account",
+      "status": null,
+      "finalUrl": null,
+      "contentHash": null
     },
     {
       "id": "place-shoshoni",
