@@ -1,7 +1,7 @@
 {
   "owner": "therealwindycity",
   "volumeSize": 250,
-  "generatedAt": "2026-12-02T13:18:34.789Z",
+  "generatedAt": "2026-12-03T16:51:47.050Z",
   "places": [
     {
       "id": "afton",
@@ -841,7 +841,7 @@
       "sourceUrl": "https://www.sheridanwy.gov/government/clerk_s_office/agendas_and_minutes",
       "documents": [],
       "errors": [
-        "Host drift from https://www.sheridanwy.gov/UserFiles/Servers/Server_14895975/Image/Government/City%20Clerk/Remaining%202026%20City%20Council%20Calendar%20with%20PC%20and%20BOA.pdf to https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_14895975/Image/Government/City%20Clerk/Remaining%202026%20City%20Council%20Calendar%20with%20PC%20and%20BOA.pdf"
+        "HTTP 403 from https://www.sheridanwy.gov/government/clerk_s_office/agendas_and_minutes"
       ]
     },
     {
@@ -1230,20 +1230,20 @@
           "repo": "civic-wy-county-niobrara"
         },
         {
+          "name": "Resolution%2026-11%202027%20Commissioner%20Meeting%20Dates.pdf",
+          "sourceUrl": "https://www.niobraracounty.org/_departments/_county_clerk/_pdfs/2026/Resolution%2026-11%202027%20Commissioner%20Meeting%20Dates.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-niobrara"
+        },
+        {
+          "name": "Resolution%2026-10%202027%20Official%20Holidays.pdf",
+          "sourceUrl": "https://www.niobraracounty.org/_departments/_county_clerk/_pdfs/2026/Resolution%2026-10%202027%20Official%20Holidays.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-niobrara"
+        },
+        {
           "name": "2025%20Niobrara%20County%20Land%20Use%20Plan.pdf",
           "sourceUrl": "https://www.niobraracounty.org/_departments/_county_clerk/_pdfs/2025/2025%20Niobrara%20County%20Land%20Use%20Plan.pdf",
-          "volume": 1,
-          "repo": "civic-wy-county-niobrara"
-        },
-        {
-          "name": "RES%2025-12%202026%20Commissioner%20Meeting%20Dates.pdf",
-          "sourceUrl": "https://www.niobraracounty.org/_departments/_commissioners/_pdfs/2025/RES%2025-12%202026%20Commissioner%20Meeting%20Dates.pdf",
-          "volume": 1,
-          "repo": "civic-wy-county-niobrara"
-        },
-        {
-          "name": "RES%2025-13%202026%20Official%20County%20Holidays.pdf",
-          "sourceUrl": "https://www.niobraracounty.org/_departments/_commissioners/_pdfs/2025/RES%2025-13%202026%20Official%20County%20Holidays.pdf",
           "volume": 1,
           "repo": "civic-wy-county-niobrara"
         },
