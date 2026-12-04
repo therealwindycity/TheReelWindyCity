@@ -1,58 +1,34 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-04T08:28:54.412Z",
+  "observed_at": "2026-12-04T17:29:34.409Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 47297857172,
+      "id": 47387548754,
       "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
       "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47297857172",
-      "created_at": "2026-12-04T08:28:37Z",
-      "jobs": [
-        {
-          "name": "verify",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47297857172/job/144921748248",
-          "steps": [
-            {
-              "name": "Set up job",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Verify public HTML features for CM",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Complete job",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
-        }
-      ],
+      "conclusion": "skipped",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387548754",
+      "created_at": "2026-12-04T17:29:29Z",
+      "jobs": [],
       "annotations": []
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 47297144091,
+      "id": 47386658332,
       "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
       "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47297144091",
-      "created_at": "2026-12-04T08:23:40Z",
+      "conclusion": "failure",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332",
+      "created_at": "2026-12-04T17:24:26Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47297144091/job/144919368527",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332/job/145228682433",
           "steps": [
             {
               "name": "Set up job",
@@ -159,8 +135,8 @@
         {
           "name": "deploy",
           "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47297144091/job/144921235684",
+          "conclusion": "failure",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332/job/145230663550",
           "steps": [
             {
               "name": "Set up job",
@@ -180,17 +156,17 @@
             {
               "name": "Verify exact public revision and run",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "failure"
             },
             {
               "name": "Verify published sitemap and robots.txt",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Verify public schedule evidence and corrected meeting labels",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Post Run actions/checkout@v4",
@@ -205,7 +181,24 @@
           ]
         }
       ],
-      "annotations": []
+      "annotations": [
+        {
+          "job": "deploy",
+          "path": ".github",
+          "line": 4,
+          "level": "warning",
+          "title": "",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/deploy-pages@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "job": "deploy",
+          "path": ".github",
+          "line": 30,
+          "level": "failure",
+          "title": "",
+          "message": "Process completed with exit code 1."
+        }
+      ]
     }
   ],
   "source_evidence": {
