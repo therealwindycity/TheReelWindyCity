@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-03T15:53:13.451Z",
+  "checkedAt": "2026-12-04T21:30:47.099Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
-  "succeeded": 24,
-  "warnings": 7,
+  "succeeded": 25,
+  "warnings": 6,
   "recorded": 91,
   "delegated": 1,
   "changed": true,
-  "structural": 3,
+  "structural": 2,
   "results": [
     {
       "id": "county-albany",
@@ -195,7 +195,7 @@
         {
           "from": "https://www.laramiecountywy.gov/",
           "to": "https://www.laramiecountywy.gov/Home",
-          "status": 302
+          "status": 301
         }
       ],
       "changed": false,
@@ -607,11 +607,11 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "6b3b1242edb5355aff6c4b1d3f643f34b732826b6e2b52c23a2477d800a594be",
-      "records": 591
+      "contentHash": "4cfae4a3bdf4abde6b244a06d2331e30cf6081837b5ecfd3c08490d027e272a7",
+      "records": 593
     },
     {
       "id": "place-cheyenne",
@@ -1173,8 +1173,8 @@
       "changed": true,
       "reason": "content-changed",
       "structural": false,
-      "contentHash": "170c388b2a94179703ac283e94524da9c1bbf31c100c748d545f9a9c2da1ee73",
-      "records": 539
+      "contentHash": "4a2c4194a88ad2a0d01f680222e2b952ae953d6cbdd5c8f5c2ba1ad0d7b17897",
+      "records": 543
     },
     {
       "id": "place-lingle",
@@ -1591,13 +1591,14 @@
       "mode": "parse",
       "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "fetched": true,
-      "changed": null,
-      "structural": true,
-      "reason": "ENO_ROWS",
-      "error": "AgendaQuick had no dated agenda or minutes rows for the pinned account",
-      "status": null,
-      "finalUrl": null,
-      "contentHash": null
+      "status": 200,
+      "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
+      "redirects": [],
+      "changed": true,
+      "reason": "content-changed",
+      "structural": false,
+      "contentHash": "c9ba9b08388c7f71fab696e49bf3751680f219a30cc7bbdeaf52cb5a46ae0c2d",
+      "records": 1
     },
     {
       "id": "place-shoshoni",
