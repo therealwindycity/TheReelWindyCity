@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-04T17:29:34.409Z",
+  "observed_at": "2026-12-04T17:29:51.178Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
@@ -12,7 +12,15 @@
       "conclusion": "skipped",
       "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387548754",
       "created_at": "2026-12-04T17:29:29Z",
-      "jobs": [],
+      "jobs": [
+        {
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "skipped",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387548754/job/145231951969",
+          "steps": []
+        }
+      ],
       "annotations": []
     },
     {
