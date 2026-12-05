@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T21:30:47.099Z",
+  "checkedAt": "2026-12-05T21:18:37.899Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -195,7 +195,7 @@
         {
           "from": "https://www.laramiecountywy.gov/",
           "to": "https://www.laramiecountywy.gov/Home",
-          "status": 301
+          "status": 302
         }
       ],
       "changed": false,
@@ -607,8 +607,8 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "4cfae4a3bdf4abde6b244a06d2331e30cf6081837b5ecfd3c08490d027e272a7",
       "records": 593
@@ -1173,7 +1173,7 @@
       "changed": true,
       "reason": "content-changed",
       "structural": false,
-      "contentHash": "4a2c4194a88ad2a0d01f680222e2b952ae953d6cbdd5c8f5c2ba1ad0d7b17897",
+      "contentHash": "5b9828852fdd08a5d1a0975e60a5ca2d3ed3118a87c8f08419acc47a3d9a8437",
       "records": 543
     },
     {
@@ -1594,8 +1594,8 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "c9ba9b08388c7f71fab696e49bf3751680f219a30cc7bbdeaf52cb5a46ae0c2d",
       "records": 1
