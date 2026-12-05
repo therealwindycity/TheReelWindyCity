@@ -1,42 +1,58 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-04T17:29:51.178Z",
+  "observed_at": "2026-12-05T00:14:49.272Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 47387548754,
-      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387548754",
-      "created_at": "2026-12-04T17:29:29Z",
+      "id": 47452937613,
+      "sha": "20b5fb5649e355edf28484dd3a2492d03c252f98",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47452937613",
+      "created_at": "2026-12-05T00:14:44Z",
       "jobs": [
         {
           "name": "verify",
           "status": "completed",
-          "conclusion": "skipped",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387548754/job/145231951969",
-          "steps": []
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47452937613/job/145459090069",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify public HTML features for CM",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
         }
       ],
       "annotations": []
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 47386658332,
-      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+      "id": 47452365575,
+      "sha": "20b5fb5649e355edf28484dd3a2492d03c252f98",
       "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332",
-      "created_at": "2026-12-04T17:24:26Z",
+      "conclusion": "success",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47452365575",
+      "created_at": "2026-12-05T00:10:05Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332/job/145228682433",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47452365575/job/145457132424",
           "steps": [
             {
               "name": "Set up job",
@@ -143,8 +159,8 @@
         {
           "name": "deploy",
           "status": "completed",
-          "conclusion": "failure",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332/job/145230663550",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47452365575/job/145458681036",
           "steps": [
             {
               "name": "Set up job",
@@ -164,17 +180,17 @@
             {
               "name": "Verify exact public revision and run",
               "status": "completed",
-              "conclusion": "failure"
+              "conclusion": "success"
             },
             {
               "name": "Verify published sitemap and robots.txt",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Verify public schedule evidence and corrected meeting labels",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Post Run actions/checkout@v4",
@@ -189,43 +205,26 @@
           ]
         }
       ],
-      "annotations": [
-        {
-          "job": "deploy",
-          "path": ".github",
-          "line": 4,
-          "level": "warning",
-          "title": "",
-          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/deploy-pages@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
-        },
-        {
-          "job": "deploy",
-          "path": ".github",
-          "line": 30,
-          "level": "failure",
-          "title": "",
-          "message": "Process completed with exit code 1."
-        }
-      ]
+      "annotations": []
     }
   ],
   "source_evidence": {
-    "run": 47297144091,
-    "revision": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47297144091",
-    "artifact_id": 15823295667,
+    "run": 47452365575,
+    "revision": "20b5fb5649e355edf28484dd3a2492d03c252f98",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47452365575",
+    "artifact_id": 15903480746,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
-      "run_id": "47297144091",
-      "built_at": "2026-12-04T08:27:20.335921+00:00",
+      "revision": "20b5fb5649e355edf28484dd3a2492d03c252f98",
+      "run_id": "47452365575",
+      "built_at": "2026-12-05T00:13:34.132710+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-04T08:26:19.162Z",
+      "observedAt": "2026-12-05T00:12:49.348Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
