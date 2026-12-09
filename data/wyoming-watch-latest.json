@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T03:00:02.514Z",
+  "checkedAt": "2026-12-09T00:07:12.926Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -7,7 +7,7 @@
   "warnings": 6,
   "recorded": 91,
   "delegated": 1,
-  "changed": true,
+  "changed": false,
   "structural": 2,
   "results": [
     {
@@ -1170,8 +1170,8 @@
       "status": 200,
       "finalUrl": "https://cityoflaramie.org/AgendaCenter",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "8235db65a4534b94dbbbecf1933e73db4c8a02b55fe502939deddc3818829866",
       "records": 548
