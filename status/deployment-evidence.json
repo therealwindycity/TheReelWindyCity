@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-09T12:01:50.011Z",
+  "observed_at": "2026-12-10T02:59:53.652Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 48297321363,
-      "sha": "b3459f66ee8eb7e4e649b9905a9b0a55673421c7",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48297321363",
-      "created_at": "2026-12-09T12:01:31Z",
+      "id": 48460904106,
+      "sha": "30dcd533ea7500ac417818ae96f8668bcac68d7c",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48460904106",
+      "created_at": "2026-12-10T02:59:47Z",
       "jobs": [
         {
           "name": "verify",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48297321363/job/148280058690",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48460904106/job/148860742396",
           "steps": [
             {
               "name": "Set up job",
@@ -41,18 +41,18 @@
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 48296615553,
-      "sha": "b3459f66ee8eb7e4e649b9905a9b0a55673421c7",
+      "id": 48460350227,
+      "sha": "30dcd533ea7500ac417818ae96f8668bcac68d7c",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48296615553",
-      "created_at": "2026-12-09T11:57:23Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48460350227",
+      "created_at": "2026-12-10T02:55:22Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48296615553/job/148277609892",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48460350227/job/148858839512",
           "steps": [
             {
               "name": "Set up job",
@@ -160,7 +160,7 @@
           "name": "deploy",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48296615553/job/148279493057",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48460350227/job/148860364886",
           "steps": [
             {
               "name": "Set up job",
@@ -209,22 +209,22 @@
     }
   ],
   "source_evidence": {
-    "run": 48296615553,
-    "revision": "b3459f66ee8eb7e4e649b9905a9b0a55673421c7",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48296615553",
-    "artifact_id": 16281021146,
+    "run": 48460350227,
+    "revision": "30dcd533ea7500ac417818ae96f8668bcac68d7c",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48460350227",
+    "artifact_id": 16361166706,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "b3459f66ee8eb7e4e649b9905a9b0a55673421c7",
-      "run_id": "48296615553",
-      "built_at": "2026-12-09T12:00:26.905268+00:00",
+      "revision": "30dcd533ea7500ac417818ae96f8668bcac68d7c",
+      "run_id": "48460350227",
+      "built_at": "2026-12-10T02:58:41.885256+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-09T11:59:35.201Z",
+      "observedAt": "2026-12-10T02:57:44.415Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
