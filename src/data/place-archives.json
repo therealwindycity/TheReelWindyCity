@@ -1,7 +1,7 @@
 {
   "owner": "therealwindycity",
   "volumeSize": 250,
-  "generatedAt": "2026-12-10T05:15:17.385Z",
+  "generatedAt": "2026-12-11T07:17:45.630Z",
   "places": [
     {
       "id": "afton",
@@ -470,9 +470,7 @@
       "repoUrl": "https://github.com/therealwindycity/civic-wy-place-jackson",
       "sourceUrl": "https://www.jacksonwy.gov/491/Agendas-Minutes",
       "documents": [],
-      "errors": [
-        "HTTP 500 from https://www.jacksonwy.gov/491/Agendas-Minutes"
-      ]
+      "errors": []
     },
     {
       "id": "kaycee",
@@ -1105,9 +1103,7 @@
       "repoUrl": "https://github.com/therealwindycity/civic-wy-county-carbon",
       "sourceUrl": "https://www.carboncountywy.gov/",
       "documents": [],
-      "errors": [
-        "fetch failed"
-      ]
+      "errors": []
     },
     {
       "id": "converse",
@@ -1357,9 +1353,7 @@
       "repoUrl": "https://github.com/therealwindycity/civic-wy-county-teton",
       "sourceUrl": "https://www.tetoncountywy.gov/",
       "documents": [],
-      "errors": [
-        "HTTP 521 from https://www.tetoncountywy.gov/"
-      ]
+      "errors": []
     },
     {
       "id": "uinta",
@@ -1389,12 +1383,6 @@
       "repoUrl": "https://github.com/therealwindycity/civic-wy-county-weston",
       "sourceUrl": "https://www.westongov.com/",
       "documents": [
-        {
-          "name": "September-19-2025-Special-Meeting-Notice.pdf",
-          "sourceUrl": "https://www.westongov.com/wp-content/uploads/2025/09/September-19-2025-Special-Meeting-Notice.pdf",
-          "volume": 1,
-          "repo": "civic-wy-county-weston"
-        },
         {
           "name": "Board-openings-WC-EMS-District.pdf",
           "sourceUrl": "https://www.westongov.com/wp-content/uploads/2025/09/Board-openings-WC-EMS-District.pdf",
@@ -1428,12 +1416,6 @@
         {
           "name": "2027-scholarship-app.pdf",
           "sourceUrl": "https://www.westongov.com/wp-content/uploads/2026/12/2027-scholarship-app.pdf",
-          "volume": 1,
-          "repo": "civic-wy-county-weston"
-        },
-        {
-          "name": "County-Health-Officer-Job-Description.pdf",
-          "sourceUrl": "https://www.westongov.com/wp-content/uploads/2021/06/County-Health-Officer-Job-Description.pdf",
           "volume": 1,
           "repo": "civic-wy-county-weston"
         }
