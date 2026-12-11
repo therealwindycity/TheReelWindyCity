@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T04:09:21.300Z",
+  "checkedAt": "2026-12-11T06:36:58.260Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -7,7 +7,7 @@
   "warnings": 6,
   "recorded": 91,
   "delegated": 1,
-  "changed": false,
+  "changed": true,
   "structural": 2,
   "results": [
     {
@@ -967,11 +967,11 @@
       "status": 200,
       "finalUrl": "https://www.grwyo.org/AgendaCenter",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "25def6620f1de58636e373216dc21dc48909b075ee7fd4556ce95a724e0713c1",
-      "records": 71
+      "contentHash": "f9954e11975d7496cc51c53545931744506b0b5236583a1ea2e29c576d22e238",
+      "records": 78
     },
     {
       "id": "place-greybull",
@@ -1594,11 +1594,11 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "c9ba9b08388c7f71fab696e49bf3751680f219a30cc7bbdeaf52cb5a46ae0c2d",
-      "records": 1
+      "contentHash": "7fcfc2dc6dc6f95cfef877210b3cdf63319e1862292a10af82ac09a4b8aa5a47",
+      "records": 3
     },
     {
       "id": "place-shoshoni",
