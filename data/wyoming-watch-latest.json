@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T06:36:58.260Z",
+  "checkedAt": "2026-12-12T06:33:53.355Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -607,11 +607,11 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "4cfae4a3bdf4abde6b244a06d2331e30cf6081837b5ecfd3c08490d027e272a7",
-      "records": 593
+      "contentHash": "680c0116838c74e2bee420594a3ccda80fac9b646c9720da92f4a96c93b7fb18",
+      "records": 596
     },
     {
       "id": "place-cheyenne",
@@ -967,8 +967,8 @@
       "status": 200,
       "finalUrl": "https://www.grwyo.org/AgendaCenter",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "f9954e11975d7496cc51c53545931744506b0b5236583a1ea2e29c576d22e238",
       "records": 78
@@ -1170,11 +1170,11 @@
       "status": 200,
       "finalUrl": "https://cityoflaramie.org/AgendaCenter",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "8235db65a4534b94dbbbecf1933e73db4c8a02b55fe502939deddc3818829866",
-      "records": 548
+      "contentHash": "f8e74b7e9fcd51a9711c4b4f1c44c23de4244a88758b0fbc99d691f9928ed97c",
+      "records": 552
     },
     {
       "id": "place-lingle",
@@ -1594,8 +1594,8 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "7fcfc2dc6dc6f95cfef877210b3cdf63319e1862292a10af82ac09a4b8aa5a47",
       "records": 3
