@@ -1,15 +1,15 @@
 {
   "version": 1,
   "ok": true,
-  "discoveredAt": "2026-12-11T16:38:44.963Z",
+  "discoveredAt": "2026-12-12T08:53:28.717Z",
   "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
   "meetings": [
     {
-      "body": "currently-there-are-no-upcoming-events",
-      "bodyLabel": "Currently there are no Upcoming Events",
-      "date": "",
-      "time": "",
-      "agendaUrl": ""
+      "body": "name-city-council",
+      "bodyLabel": "Name, City Council",
+      "date": "date, dec 14, 2026",
+      "time": "18:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1464&view_id=5"
     }
   ]
 }
