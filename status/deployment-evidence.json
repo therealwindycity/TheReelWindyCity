@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-12T02:42:33.511Z",
+  "observed_at": "2026-12-12T02:42:44.320Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
       "id": 48920797531,
       "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920797531",
       "created_at": "2026-12-12T02:42:28Z",
       "jobs": [
