@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-11T09:14:06.936Z",
+  "observed_at": "2026-12-12T02:42:33.511Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 48752110641,
-      "sha": "f6513f2e4771a23d6c6e06e465d31c475b1ce2bd",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48752110641",
-      "created_at": "2026-12-11T09:13:51Z",
+      "id": 48920797531,
+      "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920797531",
+      "created_at": "2026-12-12T02:42:28Z",
       "jobs": [
         {
           "name": "verify",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48752110641/job/149870190100",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920797531/job/150459219148",
           "steps": [
             {
               "name": "Set up job",
@@ -41,18 +41,18 @@
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 48751399211,
-      "sha": "f6513f2e4771a23d6c6e06e465d31c475b1ce2bd",
+      "id": 48920430707,
+      "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48751399211",
-      "created_at": "2026-12-11T09:09:22Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920430707",
+      "created_at": "2026-12-12T02:38:49Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48751399211/job/149867784198",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920430707/job/150457996602",
           "steps": [
             {
               "name": "Set up job",
@@ -160,7 +160,7 @@
           "name": "deploy",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48751399211/job/149869676899",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920430707/job/150458939173",
           "steps": [
             {
               "name": "Set up job",
@@ -209,32 +209,32 @@
     }
   ],
   "source_evidence": {
-    "run": 48751399211,
-    "revision": "f6513f2e4771a23d6c6e06e465d31c475b1ce2bd",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48751399211",
-    "artifact_id": 16503348979,
+    "run": 48920430707,
+    "revision": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920430707",
+    "artifact_id": 16593510004,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "f6513f2e4771a23d6c6e06e465d31c475b1ce2bd",
-      "run_id": "48751399211",
-      "built_at": "2026-12-11T09:12:44.259234+00:00",
+      "revision": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
+      "run_id": "48920430707",
+      "built_at": "2026-12-12T02:41:29.815003+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-11T09:11:53.480Z",
+      "observedAt": "2026-12-12T02:40:48.138Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
       "meetings": [
         {
-          "body": "currently-there-are-no-upcoming-events",
-          "bodyLabel": "Currently there are no Upcoming Events",
-          "date": "",
-          "time": "",
-          "agendaUrl": ""
+          "body": "name-city-council",
+          "bodyLabel": "Name, City Council",
+          "date": "date, dec 14, 2026",
+          "time": "18:00",
+          "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1464&view_id=5"
         }
       ]
     },
