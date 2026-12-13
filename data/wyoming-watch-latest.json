@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T06:33:53.355Z",
+  "checkedAt": "2026-12-13T05:14:25.459Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -7,7 +7,7 @@
   "warnings": 6,
   "recorded": 91,
   "delegated": 1,
-  "changed": true,
+  "changed": false,
   "structural": 2,
   "results": [
     {
@@ -607,8 +607,8 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "680c0116838c74e2bee420594a3ccda80fac9b646c9720da92f4a96c93b7fb18",
       "records": 596
@@ -1170,8 +1170,8 @@
       "status": 200,
       "finalUrl": "https://cityoflaramie.org/AgendaCenter",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "f8e74b7e9fcd51a9711c4b4f1c44c23de4244a88758b0fbc99d691f9928ed97c",
       "records": 552
