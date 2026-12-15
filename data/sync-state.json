@@ -1,14 +1,21 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T02:21:55.973Z",
-  "contentHash": "1c6117d59d6bca2c365f58569b7d5212dc21e4519276c41eff18a91d5516566b",
+  "checkedAt": "2026-12-15T21:58:45.971Z",
+  "contentHash": "ad7cbb8d52a0e73fc4737b4ba7ce59a739678865a5c1c66316402208d2d030a6",
   "meetings": [
     {
-      "body": "name-city-council",
-      "bodyLabel": "Name, City Council",
-      "date": "in progress open video only in windows media player",
-      "time": "",
-      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1464&view_id=5"
+      "body": "name-public-services-committee",
+      "bodyLabel": "Name, Public Services Committee",
+      "date": "date, dec 21, 2026",
+      "time": "12:00",
+      "agendaUrl": ""
+    },
+    {
+      "body": "name-finance-committee",
+      "bodyLabel": "Name, Finance Committee",
+      "date": "date, dec 22, 2026",
+      "time": "12:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1465&view_id=5"
     }
   ]
 }
