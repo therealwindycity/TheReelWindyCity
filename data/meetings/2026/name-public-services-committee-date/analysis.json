@@ -1,16 +1,16 @@
 {
   "meetingId": "name-public-services-committee-date",
-  "generatedAt": "2026-12-15T21:58:45.325Z",
+  "generatedAt": "2026-12-16T20:01:50.284Z",
   "generatedBy": [
     "rules-v1",
     "llm-v1"
   ],
   "summary": {
-    "items": 7,
-    "findings": 2,
+    "items": 9,
+    "findings": 4,
     "bySeverity": {
       "act": 1,
-      "watch": 1,
+      "watch": 3,
       "info": 0
     }
   },
@@ -21,16 +21,26 @@
       "title": "Ordinance on final (3rd) reading — last scheduled opportunity for input",
       "detail": "Third reading is typically the passage vote. Public comment after this point is drastically less effective; this is the last agenda step where input can change the outcome.",
       "itemNumbers": [
-        "10"
+        "7",
+        "8",
+        "9"
       ],
       "kind": "Ordinance · 3rd reading",
       "evidence": [
         {
-          "quote": "10. ORDINANCE – 3rd READING – Defining the terms and conditions of employment for sworn officers of the Cheyenne Police Department beginning with the January 2027 payroll and continuing until the passage of a replacement",
+          "quote": "7. ORDINANCE – 3rd READING – Creating Sections 1.1.8, 1.1.9, and 5.8.9; and amending Sections 1.4.3, 4.5.3, and 4.5.4 of the Unified Development Code to clarify requirements around establishing uses, including expectatio",
+          "page": 1
+        },
+        {
+          "quote": "8. ORDINANCE – 3rd READING – Amending Sections 1.4.3, 1.4.4, and 5.1.4 and creating Section 5.7.14 of the Cheyenne Unified Development Code to create definitions and establish use allowances for power generation faciliti",
+          "page": 1
+        },
+        {
+          "quote": "9. ORDINANCE – 3rd READING – Amending Section 2.04.140, Rules of Order – Modification-Suspension of Rules, of Chapter 2.04, Mayor and City Council, of Title 2, Administration and Personnel, of the Municipal Code of the C",
           "page": 1
         }
       ],
-      "citation": "Posted name-public-services-committee-date agenda, item 10, page 1",
+      "citation": "Posted agenda, item(s) 7, 8, 9",
       "generatedBy": "rules-v1"
     },
     {
@@ -39,26 +49,77 @@
       "title": "Ordinance on 2nd reading — text can still be amended",
       "detail": "Second reading is where amendments are still routine; track the final language here.",
       "itemNumbers": [
-        "11",
-        "16",
-        "17"
+        "12",
+        "13",
+        "14",
+        "15"
       ],
       "kind": "Ordinance · 2nd reading",
       "evidence": [
         {
-          "quote": "11. ORDINANCE – 2nd READING – Increasing the compensation for the Mayor of the City of Cheyenne, commencing with the mayoral term of office beginning in January 2029, and repealing Ordinance No. 4430 as specified. (SPONS",
+          "quote": "12. ORDINANCE – 2nd READING – Annexing to the City of Cheyenne, Wyoming, land southwest of the intersection of US Highway 30 and Christensen Road. (SPONSOR – DR. ALDRICH) ACTION: Supporting Document",
           "page": 1
         },
         {
-          "quote": "16. ORDINANCE – 2nd READING – Amending Section 3.1 of Ordinance No. 3979, the Natural Gas Franchise granted to Cheyenne Light, Fuel and Power Company, to increase the franchise fee from two percent (2%) to two and one-ha",
+          "quote": "13. ORDINANCE – 2nd READING – Amending the Official Zoning Map of the City of Cheyenne, establishing the zoning classification of AG – Agricultural for land annexed to the City of Cheyenne, located southwest of the inter",
           "page": 1
         },
         {
-          "quote": "17. ORDINANCE – 2nd READING – Amending Section 3.1 of Ordinance No. 3966, the Electric Franchise granted to Cheyenne Light, Fuel and Power Company, to increase the franchise fee from two percent (2%) to two and one-half ",
+          "quote": "14. ORDINANCE – 2nd READING – Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classification for land located southwest of the intersection of US Highway 30 and Christensen Road from AG – Ag",
+          "page": 1
+        },
+        {
+          "quote": "15. ORDINANCE – 2nd READING – Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classification for land located south of Oak Valley Lane between Marshall Road and Syracuse Road from MR Medium-",
           "page": 1
         }
       ],
-      "citation": "Posted agenda, item(s) 11, 16, 17",
+      "citation": "Posted agenda, item(s) 12, 13, 14, 15",
+      "generatedBy": "rules-v1"
+    },
+    {
+      "id": "annexation",
+      "severity": "watch",
+      "title": "Territorial annexation",
+      "detail": "Annexation moves land into city jurisdiction and usually precedes zoning/service decisions with long-term effects. Verify the associated zoning-map and service-commitment items posted alongside it.",
+      "itemNumbers": [
+        "12"
+      ],
+      "kind": "Ordinance · 2nd reading",
+      "evidence": [
+        {
+          "quote": "12. ORDINANCE – 2nd READING – Annexing to the City of Cheyenne, Wyoming, land southwest of the intersection of US Highway 30 and Christensen Road. (SPONSOR – DR. ALDRICH) ACTION: Supporting Document",
+          "page": 1
+        }
+      ],
+      "citation": "Posted name-public-services-committee-date agenda, item 12, page 1",
+      "generatedBy": "rules-v1"
+    },
+    {
+      "id": "zoning-map-amendment",
+      "severity": "watch",
+      "title": "Official Zoning Map amendment",
+      "detail": "Changes the zoning classification of specific land. Check whether notice to affected owners was published and whether the parcel is near you (see the site's impact map for prior examples).",
+      "itemNumbers": [
+        "13",
+        "14",
+        "15"
+      ],
+      "kind": "Ordinance · 2nd reading",
+      "evidence": [
+        {
+          "quote": "13. ORDINANCE – 2nd READING – Amending the Official Zoning Map of the City of Cheyenne, establishing the zoning classification of AG – Agricultural for land annexed to the City of Cheyenne, located southwest of the inter",
+          "page": 1
+        },
+        {
+          "quote": "14. ORDINANCE – 2nd READING – Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classification for land located southwest of the intersection of US Highway 30 and Christensen Road from AG – Ag",
+          "page": 1
+        },
+        {
+          "quote": "15. ORDINANCE – 2nd READING – Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classification for land located south of Oak Valley Lane between Marshall Road and Syracuse Road from MR Medium-",
+          "page": 1
+        }
+      ],
+      "citation": "Posted agenda, item(s) 13, 14, 15",
       "generatedBy": "rules-v1"
     }
   ]
