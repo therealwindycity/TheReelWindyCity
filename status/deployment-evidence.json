@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-16T14:44:07.142Z",
+  "observed_at": "2026-12-16T22:29:35.361Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 49823148903,
-      "sha": "1043d725d8e0bc83a5c4780c746426f9b9dbe663",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49823148903",
-      "created_at": "2026-12-16T14:43:24Z",
+      "id": 49921211383,
+      "sha": "7d16d7b0589e6e4fdef68b817f88e7e3dcd34731",
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49921211383",
+      "created_at": "2026-12-16T22:29:30Z",
       "jobs": [
         {
           "name": "verify",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49823148903/job/153510803297",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49921211383/job/153860073398",
           "steps": [
             {
               "name": "Set up job",
@@ -26,13 +26,8 @@
             },
             {
               "name": "Verify public HTML features for CM",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Complete job",
-              "status": "completed",
-              "conclusion": "success"
+              "status": "in_progress",
+              "conclusion": null
             }
           ]
         }
@@ -41,18 +36,18 @@
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 49822110088,
-      "sha": "1043d725d8e0bc83a5c4780c746426f9b9dbe663",
+      "id": 49920330486,
+      "sha": "7d16d7b0589e6e4fdef68b817f88e7e3dcd34731",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49822110088",
-      "created_at": "2026-12-16T14:38:28Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49920330486",
+      "created_at": "2026-12-16T22:24:44Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49822110088/job/153507020537",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49920330486/job/153856921007",
           "steps": [
             {
               "name": "Set up job",
@@ -160,7 +155,7 @@
           "name": "deploy",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49822110088/job/153509583491",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49920330486/job/153859398268",
           "steps": [
             {
               "name": "Set up job",
@@ -209,22 +204,22 @@
     }
   ],
   "source_evidence": {
-    "run": 49822110088,
-    "revision": "1043d725d8e0bc83a5c4780c746426f9b9dbe663",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49822110088",
-    "artifact_id": 17012101687,
+    "run": 49920330486,
+    "revision": "7d16d7b0589e6e4fdef68b817f88e7e3dcd34731",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49920330486",
+    "artifact_id": 17054679305,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "1043d725d8e0bc83a5c4780c746426f9b9dbe663",
-      "run_id": "49822110088",
-      "built_at": "2026-12-16T14:41:36.393234+00:00",
+      "revision": "7d16d7b0589e6e4fdef68b817f88e7e3dcd34731",
+      "run_id": "49920330486",
+      "built_at": "2026-12-16T22:28:17.743043+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-16T14:40:40.887Z",
+      "observedAt": "2026-12-16T22:27:22.620Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
@@ -234,7 +229,7 @@
           "bodyLabel": "Name, Public Services Committee",
           "date": "date, dec 21, 2026",
           "time": "12:00",
-          "agendaUrl": ""
+          "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1466&view_id=5"
         },
         {
           "body": "name-finance-committee",
