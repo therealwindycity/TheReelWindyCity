@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T18:27:10.176Z",
+  "checkedAt": "2026-12-18T18:07:49.779Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -1170,8 +1170,8 @@
       "status": 200,
       "finalUrl": "https://cityoflaramie.org/AgendaCenter",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "692db786c0b0ce856fa504b53d160777415370bae0750ca5b749edf60ebdfaec",
       "records": 559
@@ -1594,11 +1594,11 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "7fcfc2dc6dc6f95cfef877210b3cdf63319e1862292a10af82ac09a4b8aa5a47",
-      "records": 3
+      "contentHash": "843c12f461b6e0a31bac2c571a3c156826ed346940c3d3ccc83a86615a620e9f",
+      "records": 4
     },
     {
       "id": "place-shoshoni",
