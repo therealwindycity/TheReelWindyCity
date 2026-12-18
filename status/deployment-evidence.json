@@ -1,58 +1,42 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-18T15:48:36.272Z",
+  "observed_at": "2026-12-18T20:10:17.447Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 50330574419,
-      "sha": "867a7139edf2083500b7ec856e758c2e942f31d4",
+      "id": 50378793158,
+      "sha": "6c3977b26affda7682771e711953a2e3085a78e3",
       "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50330574419",
-      "created_at": "2026-12-18T15:47:57Z",
+      "conclusion": "skipped",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378793158",
+      "created_at": "2026-12-18T20:10:08Z",
       "jobs": [
         {
           "name": "verify",
           "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50330574419/job/155256830174",
-          "steps": [
-            {
-              "name": "Set up job",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Verify public HTML features for CM",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Complete job",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
+          "conclusion": "skipped",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378793158/job/155425265078",
+          "steps": []
         }
       ],
       "annotations": []
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 50329666852,
-      "sha": "867a7139edf2083500b7ec856e758c2e942f31d4",
+      "id": 50378682821,
+      "sha": "6c3977b26affda7682771e711953a2e3085a78e3",
       "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50329666852",
-      "created_at": "2026-12-18T15:43:13Z",
+      "conclusion": "failure",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378682821",
+      "created_at": "2026-12-18T20:09:16Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50329666852/job/155253689484",
+          "conclusion": "failure",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378682821/job/155424834379",
           "steps": [
             {
               "name": "Set up job",
@@ -62,85 +46,75 @@
             {
               "name": "Run actions/checkout@v4",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "failure"
             },
             {
               "name": "Run actions/setup-node@v4",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Run npm ci",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "CM calendar and source-check regression gate",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Restore scanner-archive linkage cache",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Refresh the Socrata scanner-archive linkage database",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Check official posted meetings with explicit unavailable state",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Restore legal audit discovery cache",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Discover and screen official meeting agendas",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Save legal audit discovery cache",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Enable GitHub Pages if not already enabled",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Build static site",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Stamp exact built revision without claiming fresh collection",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Run actions/upload-pages-artifact@v3",
               "status": "completed",
-              "conclusion": "success"
+              "conclusion": "skipped"
             },
             {
               "name": "Preserve build and collection diagnostics",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Post Restore scanner-archive linkage cache",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Post Run actions/setup-node@v4",
               "status": "completed",
               "conclusion": "success"
             },
@@ -159,53 +133,61 @@
         {
           "name": "deploy",
           "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50329666852/job/155256015191",
-          "steps": [
-            {
-              "name": "Set up job",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Run actions/checkout@v4",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Run actions/deploy-pages@v4",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Verify exact public revision and run",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Verify published sitemap and robots.txt",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Verify public schedule evidence and corrected meeting labels",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Post Run actions/checkout@v4",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Complete job",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
+          "conclusion": "skipped",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378682821/job/155425238333",
+          "steps": []
         }
       ],
-      "annotations": []
+      "annotations": [
+        {
+          "job": "build",
+          "path": ".github",
+          "line": 2,
+          "level": "warning",
+          "title": "",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "job": "build",
+          "path": ".github",
+          "line": 18,
+          "level": "warning",
+          "title": "",
+          "message": "No files were found with the provided path: CI_DIAGNOSTICS.md\ndata/source-check.json\nout/status/deployment.json\nout/status/source-check.json. No artifacts will be uploaded."
+        },
+        {
+          "job": "build",
+          "path": ".github",
+          "line": 69,
+          "level": "failure",
+          "title": "",
+          "message": "The process '/usr/bin/git' failed with exit code 128"
+        },
+        {
+          "job": "build",
+          "path": ".github",
+          "line": 68,
+          "level": "failure",
+          "title": "",
+          "message": "unable to access 'https://github.com/therealwindycity/TheReelWindyCity/': Failed to connect to github.com port 443 after 52 ms: Could not connect to server"
+        },
+        {
+          "job": "build",
+          "path": ".github",
+          "line": 64,
+          "level": "failure",
+          "title": "",
+          "message": "unable to access 'https://github.com/therealwindycity/TheReelWindyCity/': Failed to connect to github.com port 443 after 54 ms: Could not connect to server"
+        },
+        {
+          "job": "build",
+          "path": ".github",
+          "line": 60,
+          "level": "failure",
+          "title": "",
+          "message": "unable to access 'https://github.com/therealwindycity/TheReelWindyCity/': Failed to connect to github.com port 443 after 62 ms: Could not connect to server"
+        }
+      ]
     }
   ],
   "source_evidence": {
