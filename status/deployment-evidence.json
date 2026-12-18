@@ -1,42 +1,58 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-18T20:10:32.775Z",
+  "observed_at": "2026-12-18T23:50:10.806Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 50378793158,
+      "id": 50413383582,
       "sha": "6c3977b26affda7682771e711953a2e3085a78e3",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378793158",
-      "created_at": "2026-12-18T20:10:08Z",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50413383582",
+      "created_at": "2026-12-18T23:50:02Z",
       "jobs": [
         {
           "name": "verify",
           "status": "completed",
-          "conclusion": "skipped",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378793158/job/155425265078",
-          "steps": []
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50413383582/job/155545184343",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify public HTML features for CM",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
         }
       ],
       "annotations": []
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 50378682821,
+      "id": 50412877686,
       "sha": "6c3977b26affda7682771e711953a2e3085a78e3",
       "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378682821",
-      "created_at": "2026-12-18T20:09:16Z",
+      "conclusion": "success",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50412877686",
+      "created_at": "2026-12-18T23:46:07Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
-          "conclusion": "failure",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378682821/job/155424834379",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50412877686/job/155543473289",
           "steps": [
             {
               "name": "Set up job",
@@ -46,75 +62,85 @@
             {
               "name": "Run actions/checkout@v4",
               "status": "completed",
-              "conclusion": "failure"
+              "conclusion": "success"
             },
             {
               "name": "Run actions/setup-node@v4",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Run npm ci",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "CM calendar and source-check regression gate",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Restore scanner-archive linkage cache",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Refresh the Socrata scanner-archive linkage database",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Check official posted meetings with explicit unavailable state",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Restore legal audit discovery cache",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Discover and screen official meeting agendas",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Save legal audit discovery cache",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Enable GitHub Pages if not already enabled",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Build static site",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Stamp exact built revision without claiming fresh collection",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Run actions/upload-pages-artifact@v3",
               "status": "completed",
-              "conclusion": "skipped"
+              "conclusion": "success"
             },
             {
               "name": "Preserve build and collection diagnostics",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Restore scanner-archive linkage cache",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
               "status": "completed",
               "conclusion": "success"
             },
@@ -133,80 +159,72 @@
         {
           "name": "deploy",
           "status": "completed",
-          "conclusion": "skipped",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50378682821/job/155425238333",
-          "steps": []
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50412877686/job/155544760313",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/deploy-pages@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify exact public revision and run",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify published sitemap and robots.txt",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify public schedule evidence and corrected meeting labels",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
         }
       ],
-      "annotations": [
-        {
-          "job": "build",
-          "path": ".github",
-          "line": 2,
-          "level": "warning",
-          "title": "",
-          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
-        },
-        {
-          "job": "build",
-          "path": ".github",
-          "line": 18,
-          "level": "warning",
-          "title": "",
-          "message": "No files were found with the provided path: CI_DIAGNOSTICS.md\ndata/source-check.json\nout/status/deployment.json\nout/status/source-check.json. No artifacts will be uploaded."
-        },
-        {
-          "job": "build",
-          "path": ".github",
-          "line": 69,
-          "level": "failure",
-          "title": "",
-          "message": "The process '/usr/bin/git' failed with exit code 128"
-        },
-        {
-          "job": "build",
-          "path": ".github",
-          "line": 68,
-          "level": "failure",
-          "title": "",
-          "message": "unable to access 'https://github.com/therealwindycity/TheReelWindyCity/': Failed to connect to github.com port 443 after 52 ms: Could not connect to server"
-        },
-        {
-          "job": "build",
-          "path": ".github",
-          "line": 64,
-          "level": "failure",
-          "title": "",
-          "message": "unable to access 'https://github.com/therealwindycity/TheReelWindyCity/': Failed to connect to github.com port 443 after 54 ms: Could not connect to server"
-        },
-        {
-          "job": "build",
-          "path": ".github",
-          "line": 60,
-          "level": "failure",
-          "title": "",
-          "message": "unable to access 'https://github.com/therealwindycity/TheReelWindyCity/': Failed to connect to github.com port 443 after 62 ms: Could not connect to server"
-        }
-      ]
+      "annotations": []
     }
   ],
   "source_evidence": {
-    "run": 50329666852,
-    "revision": "867a7139edf2083500b7ec856e758c2e942f31d4",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50329666852",
-    "artifact_id": 17240473590,
+    "run": 50412877686,
+    "revision": "6c3977b26affda7682771e711953a2e3085a78e3",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/50412877686",
+    "artifact_id": 17277204378,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "867a7139edf2083500b7ec856e758c2e942f31d4",
-      "run_id": "50329666852",
-      "built_at": "2026-12-18T15:46:32.166592+00:00",
+      "revision": "6c3977b26affda7682771e711953a2e3085a78e3",
+      "run_id": "50412877686",
+      "built_at": "2026-12-18T23:48:54.323169+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-18T15:45:36.007Z",
+      "observedAt": "2026-12-18T23:48:11.759Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
