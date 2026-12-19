@@ -130,7 +130,7 @@
         "46189"
       ],
       "from": "2026-04-13",
-      "to": "2026-12-17",
+      "to": "2026-12-18",
       "probed": {
         "46189": {
           "empty": [],
@@ -194,38 +194,38 @@
       },
       {
         "year": "2022",
-        "socrataLogs": 1159,
-        "incidents": 212,
+        "socrataLogs": 1161,
+        "incidents": 214,
         "cases": 947,
         "linkableLogs": 0
       },
       {
         "year": "2023",
-        "socrataLogs": 114814,
-        "incidents": 104305,
+        "socrataLogs": 114900,
+        "incidents": 104391,
         "cases": 10509,
         "linkableLogs": 0
       },
       {
         "year": "2024",
-        "socrataLogs": 122948,
-        "incidents": 113192,
+        "socrataLogs": 123017,
+        "incidents": 113261,
         "cases": 9756,
         "linkableLogs": 0
       },
       {
         "year": "2025",
-        "socrataLogs": 116346,
-        "incidents": 106835,
+        "socrataLogs": 116279,
+        "incidents": 106768,
         "cases": 9511,
         "linkableLogs": 0
       },
       {
         "year": "2026",
-        "socrataLogs": 110564,
-        "incidents": 102046,
-        "cases": 8518,
-        "linkableLogs": 77059
+        "socrataLogs": 110843,
+        "incidents": 102306,
+        "cases": 8537,
+        "linkableLogs": 77358
       }
     ]
   },
