@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T18:07:49.779Z",
+  "checkedAt": "2026-12-19T17:39:11.425Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -607,11 +607,11 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "680c0116838c74e2bee420594a3ccda80fac9b646c9720da92f4a96c93b7fb18",
-      "records": 596
+      "contentHash": "9c0a168e972ea10da8ba4079ecd1694eed50efb2ae24b73b28864175a0fff6af",
+      "records": 598
     },
     {
       "id": "place-cheyenne",
@@ -1594,8 +1594,8 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "843c12f461b6e0a31bac2c571a3c156826ed346940c3d3ccc83a86615a620e9f",
       "records": 4
