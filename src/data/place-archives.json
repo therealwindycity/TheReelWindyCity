@@ -1,7 +1,7 @@
 {
   "owner": "therealwindycity",
   "volumeSize": 250,
-  "generatedAt": "2026-12-19T18:48:28.389Z",
+  "generatedAt": "2026-12-20T18:49:53.271Z",
   "places": [
     {
       "id": "afton",
@@ -1021,10 +1021,57 @@
       "repo": "civic-wy-county-big-horn",
       "repoUrl": "https://github.com/therealwindycity/civic-wy-county-big-horn",
       "sourceUrl": "https://www.bighorncountywy.gov/",
-      "documents": [],
-      "errors": [
-        "fetch failed"
-      ]
+      "documents": [
+        {
+          "name": "BHC-Economic.pdf",
+          "sourceUrl": "http://www.bighorncountywy.gov/images/downloads/BHC-Economic.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "PUBLIC_NOTICE.pdf",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/downloads/PUBLIC_NOTICE.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "Job_Application.pdf",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/Job_Application.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "Board_Membership_Application_2025.doc",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/Board_Membership_Application_2025.doc",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "Weed_and_Pest_PETITION_and_MAP_2025.pdf",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/Weed_and_Pest_PETITION_and_MAP_2025.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "Board-member-handbook-2023.pdf",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/Board-member-handbook-2023.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "Commissioners_Scholarship_Application_2026.pdf",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/Commissioners_Scholarship_Application_2026.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        },
+        {
+          "name": "MedWheelHPP_Sept1996_and_ammend.pdf",
+          "sourceUrl": "https://www.bighorncountywy.gov/images/MedWheelHPP_Sept1996_and_ammend.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-big-horn"
+        }
+      ],
+      "errors": []
     },
     {
       "id": "campbell",
