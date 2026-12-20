@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T17:39:11.425Z",
+  "checkedAt": "2026-12-20T17:45:26.917Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -7,7 +7,7 @@
   "warnings": 6,
   "recorded": 91,
   "delegated": 1,
-  "changed": true,
+  "changed": false,
   "structural": 2,
   "results": [
     {
@@ -195,7 +195,7 @@
         {
           "from": "https://www.laramiecountywy.gov/",
           "to": "https://www.laramiecountywy.gov/Home",
-          "status": 302
+          "status": 301
         }
       ],
       "changed": false,
@@ -607,8 +607,8 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "9c0a168e972ea10da8ba4079ecd1694eed50efb2ae24b73b28864175a0fff6af",
       "records": 598
