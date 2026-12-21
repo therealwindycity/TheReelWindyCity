@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-20T17:45:26.917Z",
+  "checkedAt": "2026-12-21T21:41:47.399Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
-  "succeeded": 25,
-  "warnings": 6,
+  "succeeded": 24,
+  "warnings": 7,
   "recorded": 91,
   "delegated": 1,
-  "changed": false,
+  "changed": true,
   "structural": 2,
   "results": [
     {
@@ -195,7 +195,7 @@
         {
           "from": "https://www.laramiecountywy.gov/",
           "to": "https://www.laramiecountywy.gov/Home",
-          "status": 301
+          "status": 302
         }
       ],
       "changed": false,
@@ -263,19 +263,13 @@
       "mode": "host-check",
       "url": "https://www.parkcounty-wy.gov/",
       "fetched": true,
-      "status": 200,
-      "finalUrl": "https://parkcounty-wy.gov/",
-      "redirects": [
-        {
-          "from": "https://www.parkcounty-wy.gov/",
-          "to": "https://parkcounty-wy.gov/",
-          "status": 301
-        }
-      ],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": null,
       "structural": false,
-      "contentHash": "da0a3bd97e4c96cbac4de1b68a1fbc68e09e04d5050ed662cf4847130a191358"
+      "reason": "source-unavailable",
+      "error": "fetch failed",
+      "status": null,
+      "finalUrl": null,
+      "contentHash": null
     },
     {
       "id": "county-platte",
@@ -1170,11 +1164,11 @@
       "status": 200,
       "finalUrl": "https://cityoflaramie.org/AgendaCenter",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "692db786c0b0ce856fa504b53d160777415370bae0750ca5b749edf60ebdfaec",
-      "records": 559
+      "contentHash": "0b881db890d6d4b1562ebf2e7dca10f0a56911a1b718f9704a3e2950c0e5a66b",
+      "records": 561
     },
     {
       "id": "place-lingle",
