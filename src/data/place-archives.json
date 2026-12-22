@@ -1,7 +1,7 @@
 {
   "owner": "therealwindycity",
   "volumeSize": 250,
-  "generatedAt": "2026-12-21T22:14:06.682Z",
+  "generatedAt": "2026-12-22T20:33:12.529Z",
   "places": [
     {
       "id": "afton",
@@ -1269,10 +1269,27 @@
       "repo": "civic-wy-county-park",
       "repoUrl": "https://github.com/therealwindycity/civic-wy-county-park",
       "sourceUrl": "https://www.parkcounty-wy.gov/",
-      "documents": [],
-      "errors": [
-        "fetch failed"
-      ]
+      "documents": [
+        {
+          "name": "Pri2026-Hand-Count-Audit-Results-Summary.pdf",
+          "sourceUrl": "https://parkcounty-wy.gov/wp-content/uploads/2026/08/Pri2026-Hand-Count-Audit-Results-Summary.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-park"
+        },
+        {
+          "name": "Road%20and%20Bridge%20Standards-DRAFT%201-08.13.2026.pdf",
+          "sourceUrl": "https://parkcounty-wy.gov/wp-content/uploads/Documents/Public%20Works/Documents/Road%20and%20Bridge%20Standards-DRAFT%201-08.13.2026.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-park"
+        },
+        {
+          "name": "Doc%20Alert%20Press%20Release.pdf",
+          "sourceUrl": "https://parkcounty-wy.gov/wp-content/uploads/Documents/Elections/Documents/Doc%20Alert%20Press%20Release.pdf",
+          "volume": 1,
+          "repo": "civic-wy-county-park"
+        }
+      ],
+      "errors": []
     },
     {
       "id": "platte",
