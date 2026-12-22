@@ -1,24 +1,40 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-22T17:04:32.833Z",
+  "observed_at": "2026-12-22T17:05:21.689Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
       "id": 51117846170,
       "sha": "8a04976e9f1854b14e8634948caa12c7ca2976c6",
-      "status": "queued",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51117846170",
       "created_at": "2026-12-22T17:04:24Z",
       "jobs": [
         {
           "name": "verify",
-          "status": "queued",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "success",
           "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51117846170/job/157855211996",
-          "steps": []
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify public HTML features for CM",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
         }
       ],
       "annotations": []
