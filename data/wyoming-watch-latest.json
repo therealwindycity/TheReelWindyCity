@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-21T21:41:47.399Z",
+  "checkedAt": "2026-12-22T19:56:43.700Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
-  "succeeded": 24,
-  "warnings": 7,
+  "succeeded": 25,
+  "warnings": 6,
   "recorded": 91,
   "delegated": 1,
   "changed": true,
@@ -263,13 +263,19 @@
       "mode": "host-check",
       "url": "https://www.parkcounty-wy.gov/",
       "fetched": true,
-      "changed": null,
+      "status": 200,
+      "finalUrl": "https://parkcounty-wy.gov/",
+      "redirects": [
+        {
+          "from": "https://www.parkcounty-wy.gov/",
+          "to": "https://parkcounty-wy.gov/",
+          "status": 301
+        }
+      ],
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
-      "reason": "source-unavailable",
-      "error": "fetch failed",
-      "status": null,
-      "finalUrl": null,
-      "contentHash": null
+      "contentHash": "da0a3bd97e4c96cbac4de1b68a1fbc68e09e04d5050ed662cf4847130a191358"
     },
     {
       "id": "county-platte",
@@ -1167,8 +1173,8 @@
       "changed": true,
       "reason": "content-changed",
       "structural": false,
-      "contentHash": "0b881db890d6d4b1562ebf2e7dca10f0a56911a1b718f9704a3e2950c0e5a66b",
-      "records": 561
+      "contentHash": "678fcc4fd843eb95cab5d92214d470f33e05bb6af135fcacd8275f4d82ebc4d8",
+      "records": 518
     },
     {
       "id": "place-lingle",
