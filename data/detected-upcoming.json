@@ -1,7 +1,7 @@
 {
   "version": 1,
   "ok": true,
-  "discoveredAt": "2026-12-23T15:54:48.752Z",
+  "discoveredAt": "2026-12-23T21:26:14.924Z",
   "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
   "meetings": [
     {
@@ -9,7 +9,7 @@
       "bodyLabel": "Name, City Council Meeting",
       "date": "date, dec 28, 2026",
       "time": "18:00",
-      "agendaUrl": ""
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1467&view_id=5"
     }
   ]
 }
