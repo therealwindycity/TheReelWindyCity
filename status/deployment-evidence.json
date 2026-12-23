@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-23T16:35:42.187Z",
+  "observed_at": "2026-12-23T21:36:56.390Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 51383402650,
-      "sha": "fe0a9651229b335585acdc6296fe949e25b88c67",
+      "id": 51443845880,
+      "sha": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51383402650",
-      "created_at": "2026-12-23T16:35:17Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443845880",
+      "created_at": "2026-12-23T21:36:45Z",
       "jobs": [
         {
           "name": "verify",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51383402650/job/158758791523",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443845880/job/158967845989",
           "steps": [
             {
               "name": "Set up job",
@@ -41,18 +41,18 @@
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 51382518717,
-      "sha": "fe0a9651229b335585acdc6296fe949e25b88c67",
+      "id": 51443041215,
+      "sha": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51382518717",
-      "created_at": "2026-12-23T16:31:11Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215",
+      "created_at": "2026-12-23T21:32:29Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51382518717/job/158755724874",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215/job/158965076606",
           "steps": [
             {
               "name": "Set up job",
@@ -160,7 +160,7 @@
           "name": "deploy",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51382518717/job/158757903831",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215/job/158967039435",
           "steps": [
             {
               "name": "Set up job",
@@ -209,22 +209,22 @@
     }
   ],
   "source_evidence": {
-    "run": 51382518717,
-    "revision": "fe0a9651229b335585acdc6296fe949e25b88c67",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51382518717",
-    "artifact_id": 17681874253,
+    "run": 51443041215,
+    "revision": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215",
+    "artifact_id": 17708338623,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "fe0a9651229b335585acdc6296fe949e25b88c67",
-      "run_id": "51382518717",
-      "built_at": "2026-12-23T16:33:56.397107+00:00",
+      "revision": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
+      "run_id": "51443041215",
+      "built_at": "2026-12-23T21:35:20.345401+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-23T16:33:12.170Z",
+      "observedAt": "2026-12-23T21:34:37.985Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
@@ -234,7 +234,7 @@
           "bodyLabel": "Name, City Council Meeting",
           "date": "date, dec 28, 2026",
           "time": "18:00",
-          "agendaUrl": ""
+          "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1467&view_id=5"
         }
       ]
     },
