@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-23T21:37:24.637Z",
+  "observed_at": "2026-12-24T01:56:23.995Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 51443845880,
+      "id": 51486870084,
       "sha": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443845880",
-      "created_at": "2026-12-23T21:36:45Z",
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51486870084",
+      "created_at": "2026-12-24T01:56:16Z",
       "jobs": [
         {
           "name": "verify",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443845880/job/158967845989",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51486870084/job/159112762846",
           "steps": [
             {
               "name": "Set up job",
@@ -26,13 +26,8 @@
             },
             {
               "name": "Verify public HTML features for CM",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Complete job",
-              "status": "completed",
-              "conclusion": "success"
+              "status": "in_progress",
+              "conclusion": null
             }
           ]
         }
@@ -41,18 +36,18 @@
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 51443041215,
+      "id": 51486282626,
       "sha": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215",
-      "created_at": "2026-12-23T21:32:29Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51486282626",
+      "created_at": "2026-12-24T01:52:18Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215/job/158965076606",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51486282626/job/159110826211",
           "steps": [
             {
               "name": "Set up job",
@@ -160,7 +155,7 @@
           "name": "deploy",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215/job/158967039435",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51486282626/job/159112252441",
           "steps": [
             {
               "name": "Set up job",
@@ -209,22 +204,22 @@
     }
   ],
   "source_evidence": {
-    "run": 51443041215,
+    "run": 51486282626,
     "revision": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51443041215",
-    "artifact_id": 17708338623,
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51486282626",
+    "artifact_id": 17727955853,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
       "revision": "1629ef9b5584666e2d794f44bd70c4b6238e39dd",
-      "run_id": "51443041215",
-      "built_at": "2026-12-23T21:35:20.345401+00:00",
+      "run_id": "51486282626",
+      "built_at": "2026-12-24T01:55:02.945899+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-23T21:34:37.985Z",
+      "observedAt": "2026-12-24T01:54:18.924Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
