@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2026-12-27T15:50:05.374Z",
+  "observed_at": "2026-12-27T20:17:45.650Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
     {
       "name": "Verify public meeting features",
-      "id": 52132885675,
-      "sha": "ffa3ece79a93e823669f34407f5af470afc69c3e",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52132885675",
-      "created_at": "2026-12-27T15:49:42Z",
+      "id": 52165671940,
+      "sha": "2a2816607fca269c22b1c63e53ce70282e1f9a1c",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52165671940",
+      "created_at": "2026-12-27T20:17:37Z",
       "jobs": [
         {
           "name": "verify",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52132885675/job/161203643201",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52165671940/job/161308672609",
           "steps": [
             {
               "name": "Set up job",
@@ -41,18 +41,18 @@
     },
     {
       "name": "Deploy to GitHub Pages",
-      "id": 52132283389,
-      "sha": "ffa3ece79a93e823669f34407f5af470afc69c3e",
+      "id": 52165155212,
+      "sha": "2a2816607fca269c22b1c63e53ce70282e1f9a1c",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52132283389",
-      "created_at": "2026-12-27T15:44:47Z",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52165155212",
+      "created_at": "2026-12-27T20:13:17Z",
       "jobs": [
         {
           "name": "build",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52132283389/job/161201726211",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52165155212/job/161306992847",
           "steps": [
             {
               "name": "Set up job",
@@ -160,7 +160,7 @@
           "name": "deploy",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52132283389/job/161203220636",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52165155212/job/161308238896",
           "steps": [
             {
               "name": "Set up job",
@@ -209,22 +209,22 @@
     }
   ],
   "source_evidence": {
-    "run": 52132283389,
-    "revision": "ffa3ece79a93e823669f34407f5af470afc69c3e",
-    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52132283389",
-    "artifact_id": 17985590899,
+    "run": 52165155212,
+    "revision": "2a2816607fca269c22b1c63e53ce70282e1f9a1c",
+    "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52165155212",
+    "artifact_id": 17998186477,
     "deployment": {
       "schema": 1,
       "project_credit": "CM",
-      "revision": "ffa3ece79a93e823669f34407f5af470afc69c3e",
-      "run_id": "52132283389",
-      "built_at": "2026-12-27T15:48:24.075126+00:00",
+      "revision": "2a2816607fca269c22b1c63e53ce70282e1f9a1c",
+      "run_id": "52165155212",
+      "built_at": "2026-12-27T20:16:21.306869+00:00",
       "scope": "Build identity only; not source freshness or complete coverage."
     },
     "source_check": {
       "version": 1,
       "ok": true,
-      "observedAt": "2026-12-27T15:47:30.398Z",
+      "observedAt": "2026-12-27T20:15:42.181Z",
       "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
       "attempts": 1,
       "error": null,
