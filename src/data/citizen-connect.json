@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "generatedBy": "sync",
- "capturedAt": "2026-12-26T16:54:43.152Z",
+ "capturedAt": "2026-12-27T17:26:09.068Z",
  "source": {
   "name": "Cheyenne / Laramie County Citizen Connect",
   "publisher": "Cheyenne Police Department & Laramie County Sheriff's Office",
@@ -16,8 +16,8 @@
  },
  "coverage": {
   "requestedStart": "2020-01-01",
-  "requestedEnd": "2026-12-25",
-  "days": 2551,
+  "requestedEnd": "2026-12-26",
+  "days": 2552,
   "weekdayOccurrences": {
    "Su": 364,
    "Mo": 364,
@@ -25,7 +25,7 @@
    "We": 365,
    "Th": 365,
    "Fr": 365,
-   "Sa": 364
+   "Sa": 365
   },
   "note": "The dashboard's date picker opens at 2020, but substantive volume begins in 2023; 2020–2022 contains only sparse records. Treat pre-2023 as pre-launch, not as low crime.",
   "substantiveStart": "2023-01-01"
@@ -61,8 +61,8 @@
   }
  ],
  "totals": {
-  "all": 468193,
-  "incidents": 428280,
+  "all": 468380,
+  "incidents": 428467,
   "cases": 39913
  },
  "rhythm": {
@@ -810,23 +810,23 @@
    ],
    "Sa": [
     [
-     2876,
-     2586,
+     2886,
+     2596,
      290
     ],
     [
-     2010,
-     1773,
+     2017,
+     1780,
      237
     ],
     [
-     1427,
-     1264,
+     1430,
+     1267,
      163
     ],
     [
-     872,
-     789,
+     875,
+     792,
      83
     ],
     [
@@ -845,88 +845,88 @@
      65
     ],
     [
-     1047,
-     948,
+     1052,
+     953,
      99
     ],
     [
-     1848,
-     1671,
+     1852,
+     1675,
      177
     ],
     [
-     2332,
-     2125,
+     2342,
+     2135,
      207
     ],
     [
-     2433,
-     2212,
+     2441,
+     2220,
      221
     ],
     [
-     2601,
-     2358,
+     2605,
+     2362,
      243
     ],
     [
-     2679,
-     2418,
+     2683,
+     2422,
      261
     ],
     [
-     2557,
-     2323,
+     2568,
+     2334,
      234
     ],
     [
-     2666,
-     2390,
+     2677,
+     2401,
      276
     ],
     [
-     2396,
-     2143,
+     2405,
+     2152,
      253
     ],
     [
-     2519,
-     2229,
+     2531,
+     2241,
      290
     ],
     [
-     2812,
-     2555,
+     2822,
+     2565,
      257
     ],
     [
-     3006,
-     2738,
+     3023,
+     2755,
      268
     ],
     [
-     3072,
-     2846,
+     3086,
+     2860,
      226
     ],
     [
-     3063,
-     2796,
+     3078,
+     2811,
      267
     ],
     [
-     2937,
-     2678,
+     2951,
+     2692,
      259
     ],
     [
-     2865,
-     2610,
+     2876,
+     2621,
      255
     ],
     [
-     2870,
-     2629,
+     2875,
+     2634,
      241
     ]
    ]
@@ -975,36 +975,36 @@
     "perOccurrence": 199
    },
    "Sa": {
-    "total": 52928,
-    "incidents": 47940,
+    "total": 53115,
+    "incidents": 48127,
     "cases": 4988,
-    "occurrences": 364,
-    "perOccurrence": 145.4
+    "occurrences": 365,
+    "perOccurrence": 145.5
    }
   },
   "hour": [
    {
     "hour": 0,
-    "total": 18421,
-    "incidents": 17182,
+    "total": 18431,
+    "incidents": 17192,
     "cases": 1239
    },
    {
     "hour": 1,
-    "total": 13060,
-    "incidents": 12004,
+    "total": 13067,
+    "incidents": 12011,
     "cases": 1056
    },
    {
     "hour": 2,
-    "total": 8707,
-    "incidents": 7913,
+    "total": 8710,
+    "incidents": 7916,
     "cases": 794
    },
    {
     "hour": 3,
-    "total": 5517,
-    "incidents": 5048,
+    "total": 5520,
+    "incidents": 5051,
     "cases": 469
    },
    {
@@ -1027,104 +1027,104 @@
    },
    {
     "hour": 7,
-    "total": 16699,
-    "incidents": 15581,
+    "total": 16704,
+    "incidents": 15586,
     "cases": 1118
    },
    {
     "hour": 8,
-    "total": 26289,
-    "incidents": 24446,
+    "total": 26293,
+    "incidents": 24450,
     "cases": 1843
    },
    {
     "hour": 9,
-    "total": 25310,
-    "incidents": 23117,
+    "total": 25320,
+    "incidents": 23127,
     "cases": 2193
    },
    {
     "hour": 10,
-    "total": 27664,
-    "incidents": 25259,
+    "total": 27672,
+    "incidents": 25267,
     "cases": 2405
    },
    {
     "hour": 11,
-    "total": 27789,
-    "incidents": 25482,
+    "total": 27793,
+    "incidents": 25486,
     "cases": 2307
    },
    {
     "hour": 12,
-    "total": 26985,
-    "incidents": 24520,
+    "total": 26989,
+    "incidents": 24524,
     "cases": 2465
    },
    {
     "hour": 13,
-    "total": 27515,
-    "incidents": 25069,
+    "total": 27526,
+    "incidents": 25080,
     "cases": 2446
    },
    {
     "hour": 14,
-    "total": 27151,
-    "incidents": 24520,
+    "total": 27162,
+    "incidents": 24531,
     "cases": 2631
    },
    {
     "hour": 15,
-    "total": 25847,
-    "incidents": 23381,
+    "total": 25856,
+    "incidents": 23390,
     "cases": 2466
    },
    {
     "hour": 16,
-    "total": 23480,
-    "incidents": 20936,
+    "total": 23492,
+    "incidents": 20948,
     "cases": 2544
    },
    {
     "hour": 17,
-    "total": 24246,
-    "incidents": 21965,
+    "total": 24256,
+    "incidents": 21975,
     "cases": 2281
    },
    {
     "hour": 18,
-    "total": 23103,
-    "incidents": 21063,
+    "total": 23120,
+    "incidents": 21080,
     "cases": 2040
    },
    {
     "hour": 19,
-    "total": 22823,
-    "incidents": 20929,
+    "total": 22837,
+    "incidents": 20943,
     "cases": 1894
    },
    {
     "hour": 20,
-    "total": 22032,
-    "incidents": 20276,
+    "total": 22047,
+    "incidents": 20291,
     "cases": 1756
    },
    {
     "hour": 21,
-    "total": 20109,
-    "incidents": 18432,
+    "total": 20123,
+    "incidents": 18446,
     "cases": 1677
    },
    {
     "hour": 22,
-    "total": 18705,
-    "incidents": 17282,
+    "total": 18716,
+    "incidents": 17293,
     "cases": 1423
    },
    {
     "hour": 23,
-    "total": 19683,
-    "incidents": 18264,
+    "total": 19688,
+    "incidents": 18269,
     "cases": 1419
    }
   ]
@@ -16437,6 +16437,12 @@
     "total": 112,
     "incidents": 112,
     "cases": 0
+   },
+   {
+    "date": "2026-12-26",
+    "total": 187,
+    "incidents": 187,
+    "cases": 0
    }
   ],
   "monthly": [
@@ -17106,11 +17112,11 @@
    },
    {
     "label": "2026-12",
-    "total": 6395,
-    "incidents": 6016,
+    "total": 6582,
+    "incidents": 6203,
     "cases": 379,
-    "days": 25,
-    "perDay": 255.8
+    "days": 26,
+    "perDay": 253.2
    }
   ],
   "yearly": [
@@ -17164,11 +17170,11 @@
    },
    {
     "label": "2026",
-    "total": 112332,
-    "incidents": 103642,
+    "total": 112519,
+    "incidents": 103829,
     "cases": 8690,
-    "days": 359,
-    "perDay": 312.9
+    "days": 360,
+    "perDay": 312.6
    }
   ]
  },
@@ -17178,42 +17184,42 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Traffic Stop",
-    "count": 57804,
+    "count": 57832,
     "share": 13.251
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Security Check",
-    "count": 34841,
+    "count": 34855,
     "share": 7.987
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Traffic Stop",
-    "count": 32905,
-    "share": 7.543
+    "count": 32915,
+    "share": 7.542
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Security Check",
-    "count": 22787,
-    "share": 5.224
+    "count": 22795,
+    "share": 5.223
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Civil Paper Service",
     "count": 20850,
-    "share": 4.779
+    "share": 4.777
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Field Interview",
-    "count": 15863,
+    "count": 15867,
     "share": 3.636
    },
    {
@@ -17221,28 +17227,28 @@
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "VIN Inspection",
     "count": 8634,
-    "share": 1.979
+    "share": 1.978
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "School Visit",
-    "count": 8425,
+    "count": 8428,
     "share": 1.931
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "911 Hang Up",
-    "count": 7322,
-    "share": 1.678
+    "count": 7327,
+    "share": 1.679
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Trespass\\Unwanted",
-    "count": 7160,
-    "share": 1.641
+    "count": 7170,
+    "share": 1.643
    },
    {
     "layer": "Incidents",
@@ -17256,7 +17262,7 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Welfare Check - Routine",
     "count": 4348,
-    "share": 0.997
+    "share": 0.996
    },
    {
     "layer": "Incidents",
@@ -17270,28 +17276,28 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Abandoned Vehicle",
     "count": 4292,
-    "share": 0.984
+    "share": 0.983
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Accident - No Injuries",
-    "count": 4189,
+    "count": 4190,
     "share": 0.96
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Suspicious Person",
-    "count": 4124,
-    "share": 0.945
+    "count": 4130,
+    "share": 0.946
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Disturbance",
-    "count": 4018,
-    "share": 0.921
+    "count": 4023,
+    "share": 0.922
    },
    {
     "layer": "Cases",
@@ -17304,7 +17310,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Special Detail",
-    "count": 3652,
+    "count": 3654,
     "share": 0.837
    },
    {
@@ -17325,8 +17331,8 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Parking Complaint",
-    "count": 3139,
-    "share": 0.72
+    "count": 3140,
+    "share": 0.719
    },
    {
     "layer": "Incidents",
@@ -17339,15 +17345,15 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Supplemental",
-    "count": 2896,
-    "share": 0.664
+    "count": 2901,
+    "share": 0.665
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "911 Hang Up",
-    "count": 2763,
-    "share": 0.633
+    "count": 2765,
+    "share": 0.634
    },
    {
     "layer": "Cases",
@@ -17361,7 +17367,7 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Wanted Person",
     "count": 2568,
-    "share": 0.589
+    "share": 0.588
    },
    {
     "layer": "Incidents",
@@ -17381,14 +17387,14 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Suspicious Vehicle",
-    "count": 2398,
+    "count": 2400,
     "share": 0.55
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Domestic Verbal",
-    "count": 2177,
+    "count": 2178,
     "share": 0.499
    },
    {
@@ -17402,8 +17408,15 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Special Detail",
-    "count": 2054,
-    "share": 0.471
+    "count": 2058,
+    "share": 0.472
+   },
+   {
+    "layer": "Incidents",
+    "agency": "Cheyenne Police Department - WY0110100",
+    "type": "Traffic Complaint - Serious",
+    "count": 2037,
+    "share": 0.467
    },
    {
     "layer": "Cases",
@@ -17411,13 +17424,6 @@
     "type": "Suspicious Circumstance",
     "count": 2036,
     "share": 0.467
-   },
-   {
-    "layer": "Incidents",
-    "agency": "Cheyenne Police Department - WY0110100",
-    "type": "Traffic Complaint - Serious",
-    "count": 2035,
-    "share": 0.466
    },
    {
     "layer": "Incidents",
@@ -17444,7 +17450,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "REDDI Report",
-    "count": 1748,
+    "count": 1750,
     "share": 0.401
    },
    {
@@ -17465,7 +17471,7 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Trespass\\Unwanted",
-    "count": 1670,
+    "count": 1671,
     "share": 0.383
    },
    {
@@ -17479,15 +17485,15 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Hit And Run",
-    "count": 1654,
-    "share": 0.379
+    "count": 1658,
+    "share": 0.38
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Vandalism",
     "count": 1595,
-    "share": 0.366
+    "share": 0.365
    },
    {
     "layer": "Incidents",
@@ -17501,14 +17507,14 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Citizen Concern",
     "count": 1420,
-    "share": 0.326
+    "share": 0.325
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Administrative",
     "count": 1346,
-    "share": 0.309
+    "share": 0.308
    },
    {
     "layer": "Cases",
@@ -17528,7 +17534,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Traffic Complaint - Minor",
-    "count": 1247,
+    "count": 1248,
     "share": 0.286
    },
    {
@@ -17549,7 +17555,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Behavioral Problems",
-    "count": 1185,
+    "count": 1186,
     "share": 0.272
    },
    {
@@ -17591,14 +17597,14 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Suspicious Circumstances",
-    "count": 1093,
+    "count": 1095,
     "share": 0.251
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Motorist Assist",
-    "count": 1086,
+    "count": 1087,
     "share": 0.249
    },
    {
@@ -17610,9 +17616,16 @@
    },
    {
     "layer": "Incidents",
+    "agency": "Cheyenne Police Department - WY0110100",
+    "type": "Compliance",
+    "count": 1033,
+    "share": 0.237
+   },
+   {
+    "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Disturbance",
-    "count": 1024,
+    "count": 1025,
     "share": 0.235
    },
    {
@@ -17621,13 +17634,6 @@
     "type": "Disturbance - Physical",
     "count": 1020,
     "share": 0.234
-   },
-   {
-    "layer": "Incidents",
-    "agency": "Cheyenne Police Department - WY0110100",
-    "type": "Compliance",
-    "count": 1010,
-    "share": 0.232
    },
    {
     "layer": "Cases",
@@ -17640,7 +17646,7 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Suspicious Person",
-    "count": 984,
+    "count": 987,
     "share": 0.226
    },
    {
@@ -17654,7 +17660,7 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Larceny",
-    "count": 942,
+    "count": 943,
     "share": 0.216
    },
    {
@@ -17694,6 +17700,13 @@
    },
    {
     "layer": "Incidents",
+    "agency": "Cheyenne Police Department - WY0110100",
+    "type": "Man Down",
+    "count": 880,
+    "share": 0.202
+   },
+   {
+    "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Suspicious Vehicle",
     "count": 880,
@@ -17705,13 +17718,6 @@
     "type": "Assist Agency",
     "count": 880,
     "share": 0.202
-   },
-   {
-    "layer": "Incidents",
-    "agency": "Cheyenne Police Department - WY0110100",
-    "type": "Man Down",
-    "count": 879,
-    "share": 0.201
    },
    {
     "layer": "Cases",
@@ -17745,7 +17751,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Animal Call",
-    "count": 837,
+    "count": 838,
     "share": 0.192
    },
    {
@@ -17795,7 +17801,7 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Public Intoxication",
     "count": 770,
-    "share": 0.177
+    "share": 0.176
    },
    {
     "layer": "Incidents",
@@ -17808,14 +17814,14 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Domestic Verbal",
-    "count": 760,
+    "count": 761,
     "share": 0.174
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Accident - With Injuries",
-    "count": 749,
+    "count": 750,
     "share": 0.172
    },
    {
@@ -17826,24 +17832,24 @@
     "share": 0.171
    },
    {
+    "layer": "Incidents",
+    "agency": "Cheyenne Police Department - WY0110100",
+    "type": "Larceny - Vehicle",
+    "count": 733,
+    "share": 0.168
+   },
+   {
     "layer": "Cases",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Destruction of Property - Veh",
     "count": 731,
-    "share": 0.168
-   },
-   {
-    "layer": "Incidents",
-    "agency": "Cheyenne Police Department - WY0110100",
-    "type": "Larceny - Vehicle",
-    "count": 731,
-    "share": 0.168
+    "share": 0.167
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Backup",
-    "count": 705,
+    "count": 706,
     "share": 0.162
    },
    {
@@ -17949,7 +17955,7 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Assist Agency - Routine",
     "count": 648,
-    "share": 0.149
+    "share": 0.148
    },
    {
     "layer": "Cases",
@@ -17962,7 +17968,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Missing Person",
-    "count": 627,
+    "count": 628,
     "share": 0.144
    },
    {
@@ -17997,7 +18003,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Alarm - Holdup\\Panic\\Duress",
-    "count": 590,
+    "count": 591,
     "share": 0.135
    },
    {
@@ -18011,7 +18017,7 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Fraud\\Forgery",
-    "count": 576,
+    "count": 577,
     "share": 0.132
    },
    {
@@ -18081,8 +18087,8 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Assist Agency",
-    "count": 512,
-    "share": 0.117
+    "count": 513,
+    "share": 0.118
    },
    {
     "layer": "Cases",
@@ -18178,22 +18184,22 @@
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
-    "type": "Offender Compliance",
-    "count": 456,
+    "type": "Animal Call",
+    "count": 457,
     "share": 0.105
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
-    "type": "Animal Call",
-    "count": 455,
+    "type": "Offender Compliance",
+    "count": 456,
     "share": 0.104
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Traffic Complaint - Serious",
-    "count": 433,
+    "count": 434,
     "share": 0.099
    },
    {
@@ -18215,13 +18221,13 @@
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Reckless Activity",
     "count": 421,
-    "share": 0.097
+    "share": 0.096
    },
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Vandalism",
-    "count": 404,
+    "count": 406,
     "share": 0.093
    },
    {
@@ -18310,6 +18316,13 @@
    },
    {
     "layer": "Incidents",
+    "agency": "Laramie County Sheriff's Department - WY0110000",
+    "type": "Impaired Person",
+    "count": 384,
+    "share": 0.088
+   },
+   {
+    "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Harassment - Digital",
     "count": 383,
@@ -18317,17 +18330,10 @@
    },
    {
     "layer": "Incidents",
-    "agency": "Laramie County Sheriff's Department - WY0110000",
-    "type": "Impaired Person",
-    "count": 382,
-    "share": 0.088
-   },
-   {
-    "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Indecency\\Lewdness",
-    "count": 381,
-    "share": 0.087
+    "count": 382,
+    "share": 0.088
    },
    {
     "layer": "Incidents",
@@ -18347,7 +18353,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Threat - Digital",
-    "count": 371,
+    "count": 372,
     "share": 0.085
    },
    {
@@ -18453,7 +18459,7 @@
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Accident - Unknown Injuries",
     "count": 312,
-    "share": 0.072
+    "share": 0.071
    },
    {
     "layer": "Incidents",
@@ -18557,7 +18563,7 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Harassment",
-    "count": 265,
+    "count": 266,
     "share": 0.061
    },
    {
@@ -18613,8 +18619,8 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Found Drugs",
-    "count": 249,
-    "share": 0.057
+    "count": 251,
+    "share": 0.058
    },
    {
     "layer": "Cases",
@@ -18746,7 +18752,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Abuse/Neglect - Past",
-    "count": 212,
+    "count": 213,
     "share": 0.049
    },
    {
@@ -18892,6 +18898,13 @@
    {
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
+    "type": "Field Interview",
+    "count": 161,
+    "share": 0.037
+   },
+   {
+    "layer": "Incidents",
+    "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Suspicious Circumstances - Past",
     "count": 160,
     "share": 0.037
@@ -18914,13 +18927,6 @@
     "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Larceny - Vehicle",
-    "count": 159,
-    "share": 0.036
-   },
-   {
-    "layer": "Incidents",
-    "agency": "Laramie County Sheriff's Department - WY0110000",
-    "type": "Field Interview",
     "count": 159,
     "share": 0.036
    },
@@ -19341,7 +19347,7 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Domestic Physical",
-    "count": 86,
+    "count": 87,
     "share": 0.02
    },
    {
@@ -19447,7 +19453,7 @@
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Trespass\\Unwanted - Past",
     "count": 72,
-    "share": 0.017
+    "share": 0.016
    },
    {
     "layer": "Incidents",
@@ -19626,6 +19632,13 @@
    },
    {
     "layer": "Incidents",
+    "agency": "Cheyenne Police Department - WY0110100",
+    "type": "Assist Agency - Fire",
+    "count": 57,
+    "share": 0.013
+   },
+   {
+    "layer": "Incidents",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Miscellaneous - Urgent",
     "count": 56,
@@ -19635,13 +19648,6 @@
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Alarm - Vehicle",
-    "count": 56,
-    "share": 0.013
-   },
-   {
-    "layer": "Incidents",
-    "agency": "Cheyenne Police Department - WY0110100",
-    "type": "Assist Agency - Fire",
     "count": 56,
     "share": 0.013
    },
@@ -20217,21 +20223,21 @@
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "Suspicious Package - Low Occ",
     "count": 24,
-    "share": 0.006
+    "share": 0.005
    },
    {
     "layer": "Cases",
     "agency": "Laramie County Sheriff's Department - WY0110000",
     "type": "REDDI Report",
     "count": 24,
-    "share": 0.006
+    "share": 0.005
    },
    {
     "layer": "Incidents",
     "agency": "Cheyenne Police Department - WY0110100",
     "type": "Robbery",
     "count": 24,
-    "share": 0.006
+    "share": 0.005
    },
    {
     "layer": "Incidents",
@@ -22765,19 +22771,19 @@
   "agencies": [
    {
     "name": "Cheyenne Police Department - WY0110100",
-    "count": 288622,
+    "count": 288755,
     "share": 66.16
    },
    {
     "name": "Laramie County Sheriff's Department - WY0110000",
-    "count": 147618,
+    "count": 147666,
     "share": 33.84
    }
   ],
   "layers": [
    {
     "name": "Incidents",
-    "count": 398277
+    "count": 398458
    },
    {
     "name": "Cases",
@@ -22786,8 +22792,8 @@
   ],
   "coverage": {
    "start": "2023-01-01",
-   "end": "2026-12-25",
-   "days": 1455,
+   "end": "2026-12-26",
+   "days": 1456,
    "source": "record-level details.json pull"
   }
  },
@@ -22800,8 +22806,8 @@
     "complete": false,
     "coverage": {
      "start": "2023-01-01",
-     "end": "2026-12-25",
-     "days": 1455,
+     "end": "2026-12-26",
+     "days": 1456,
      "source": "record-level details.json pull"
     },
     "unassigned": 11,
@@ -22809,17 +22815,17 @@
      {
       "id": "3",
       "name": "Dr. Michelle Aldrich",
-      "count": 101534
+      "count": 101574
      },
      {
       "id": "2",
       "name": "Bryan M. Cook",
-      "count": 46698
+      "count": 46720
      },
      {
       "id": "1",
       "name": "Scott Roybal",
-      "count": 167375
+      "count": 167460
      }
     ]
    },
@@ -22830,8 +22836,8 @@
     "complete": false,
     "coverage": {
      "start": "2023-01-01",
-     "end": "2026-12-25",
-     "days": 1455,
+     "end": "2026-12-26",
+     "days": 1456,
      "source": "record-level details.json pull"
     },
     "unassigned": 11,
@@ -22864,12 +22870,12 @@
      {
       "id": "13",
       "name": "SO-E",
-      "count": 8799
+      "count": 8803
      },
      {
       "id": "10",
       "name": "SO-W",
-      "count": 7385
+      "count": 7389
      },
      {
       "id": "3",
@@ -22889,7 +22895,7 @@
      {
       "id": "12",
       "name": "SO-S",
-      "count": 65754
+      "count": 65767
      },
      {
       "id": "7",
@@ -22899,12 +22905,12 @@
      {
       "id": "11",
       "name": "SO-N",
-      "count": 30313
+      "count": 30325
      },
      {
       "id": "8",
       "name": "PD-SW",
-      "count": 1599
+      "count": 1600
      }
     ]
    },
@@ -22915,8 +22921,8 @@
     "complete": false,
     "coverage": {
      "start": "2023-01-01",
-     "end": "2026-12-25",
-     "days": 1455,
+     "end": "2026-12-26",
+     "days": 1456,
      "source": "record-level details.json pull"
     },
     "unassigned": 11,
@@ -23126,8 +23132,8 @@
   ],
   "coverage": {
    "start": "2023-01-01",
-   "end": "2026-12-25",
-   "days": 1455,
+   "end": "2026-12-26",
+   "days": 1456,
    "source": "record-level details.json pull"
   }
  },
@@ -23176,359 +23182,107 @@
     "label": "Unverified Locations"
    },
    {
-    "window": "2026-01-01/2026-12-25",
+    "window": "2026-01-01/2026-12-26",
     "year": "2026",
-    "count": 7220,
+    "count": 7226,
     "label": "Unverified Locations"
    }
   ]
  },
  "sample": [
   {
-   "id": "2026-00068014",
-   "at": "2026-12-25T23:59:24.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.16,
-   "lng": -104.78
-  },
-  {
-   "id": "2026-00042005",
-   "at": "2026-12-25T23:57:14.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Fraud\\Forgery",
-   "lat": 41.19,
-   "lng": -104.83
-  },
-  {
-   "id": "2026-00068012",
-   "at": "2026-12-25T23:51:49.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.135,
-   "lng": -104.815
-  },
-  {
-   "id": "2026-00068013",
-   "at": "2026-12-25T23:49:33.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "911 Hang Up",
-   "lat": 41.14,
-   "lng": -104.795
-  },
-  {
-   "id": "2026-00068011",
-   "at": "2026-12-25T23:37:42.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.145,
-   "lng": -104.8
-  },
-  {
-   "id": "2026-00068010",
-   "at": "2026-12-25T23:36:02.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.13,
-   "lng": -104.815
-  },
-  {
-   "id": "2026-00041999",
-   "at": "2026-12-25T23:32:32.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Disturbance",
-   "lat": 41.16,
-   "lng": -104.87
-  },
-  {
-   "id": "2026-00068008",
-   "at": "2026-12-25T23:22:43.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.145,
-   "lng": -104.83
-  },
-  {
-   "id": "2026-00068009",
-   "at": "2026-12-25T23:16:40.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Threat - Digital",
-   "lat": 41.125,
-   "lng": -104.805
-  },
-  {
-   "id": "2026-00068007",
-   "at": "2026-12-25T23:10:26.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Disturbance",
-   "lat": 41.16,
-   "lng": -104.76
-  },
-  {
-   "id": "2026-00068006",
-   "at": "2026-12-25T22:58:37.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Trespass\\Unwanted",
-   "lat": 41.145,
-   "lng": -104.81
-  },
-  {
-   "id": "2026-00068004",
-   "at": "2026-12-25T22:49:38.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.135,
-   "lng": -104.745
-  },
-  {
-   "id": "2026-00068005",
-   "at": "2026-12-25T22:47:56.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Domestic Physical",
-   "lat": 41.14,
-   "lng": -104.8
-  },
-  {
-   "id": "2026-00068003",
-   "at": "2026-12-25T22:46:39.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.135,
-   "lng": -104.76
-  },
-  {
-   "id": "2026-00068002",
-   "at": "2026-12-25T22:41:50.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.13,
-   "lng": -104.78
-  },
-  {
-   "id": "2026-00068001",
-   "at": "2026-12-25T22:38:50.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.14,
-   "lng": -104.775
-  },
-  {
-   "id": "2026-00068000",
-   "at": "2026-12-25T22:38:18.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.185,
-   "lng": -104.83
-  },
-  {
-   "id": "2026-00067999",
-   "at": "2026-12-25T22:31:38.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Alarm",
-   "lat": 41.14,
-   "lng": -104.79
-  },
-  {
-   "id": "2026-00067998",
-   "at": "2026-12-25T22:24:03.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.14,
-   "lng": -104.77
-  },
-  {
-   "id": "2026-00067997",
-   "at": "2026-12-25T22:13:59.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Disturbance",
-   "lat": 41.16,
-   "lng": -104.76
-  },
-  {
-   "id": "2026-00067996",
-   "at": "2026-12-25T22:10:58.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.135,
-   "lng": -104.815
-  },
-  {
-   "id": "2026-00067995",
-   "at": "2026-12-25T22:07:42.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.1,
-   "lng": -104.78
-  },
-  {
-   "id": "2026-00067994",
-   "at": "2026-12-25T22:01:19.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.135,
-   "lng": -104.825
-  },
-  {
-   "id": "2026-00041998",
-   "at": "2026-12-25T21:37:31.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Backup",
-   "lat": 41.09,
-   "lng": -104.8
-  },
-  {
-   "id": "2026-00067993",
-   "at": "2026-12-25T21:35:12.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.145,
-   "lng": -104.76
-  },
-  {
-   "id": "2026-00067992",
-   "at": "2026-12-25T21:32:08.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.065,
-   "lng": -104.875
-  },
-  {
-   "id": "2026-00067990",
-   "at": "2026-12-25T21:29:09.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Drugs",
-   "lat": 41.135,
-   "lng": -104.815
-  },
-  {
-   "id": "2026-00067988",
-   "at": "2026-12-25T21:02:59.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Disturbance",
-   "lat": 41.105,
-   "lng": -104.805
-  },
-  {
-   "id": "2026-00041997",
-   "at": "2026-12-25T21:02:59.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Disturbance",
-   "lat": 41.105,
-   "lng": -104.805
-  },
-  {
-   "id": "2026-00067986",
-   "at": "2026-12-25T20:56:26.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.12,
-   "lng": -104.86
-  },
-  {
-   "id": "2026-00041996",
-   "at": "2026-12-25T20:33:53.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "911 Hang Up",
-   "lat": 41.12,
-   "lng": -104.77
-  },
-  {
-   "id": "2026-00041995",
-   "at": "2026-12-25T20:21:11.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Suspicious Person",
-   "lat": 41.18,
-   "lng": -104.75
-  },
-  {
-   "id": "2026-00041994",
-   "at": "2026-12-25T20:19:46.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.13,
-   "lng": -104.71
-  },
-  {
-   "id": "2026-00067982",
-   "at": "2026-12-25T19:54:49.000",
+   "id": "2026-00068150",
+   "at": "2026-12-26T23:48:10.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
    "type": "Suspicious Vehicle",
-   "lat": 41.135,
-   "lng": -104.815
+   "lat": 41.13,
+   "lng": -104.805
   },
   {
-   "id": "2026-00067980",
-   "at": "2026-12-25T19:39:13.000",
+   "id": "2026-00042052",
+   "at": "2026-12-26T23:41:56.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "School Visit",
+   "lat": 41.105,
+   "lng": -104.78
+  },
+  {
+   "id": "2026-00068149",
+   "at": "2026-12-26T23:34:17.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
    "type": "Traffic Stop",
-   "lat": 41.135,
-   "lng": -104.81
+   "lat": 41.145,
+   "lng": -104.77
   },
   {
-   "id": "2026-00067981",
-   "at": "2026-12-25T19:37:42.000",
+   "id": "2026-00068148",
+   "at": "2026-12-26T23:32:48.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
-   "type": "Suspicious Person",
-   "lat": 41.145,
+   "type": "Traffic Stop",
+   "lat": 41.165,
    "lng": -104.815
   },
   {
-   "id": "2026-00041993",
-   "at": "2026-12-25T19:32:25.000",
+   "id": "2026-00042051",
+   "at": "2026-12-26T23:16:32.000",
    "agency": "Laramie County Sheriff's Department - WY0110000",
    "layer": "Incidents",
-   "type": "Domestic Physical",
-   "lat": 41.11,
-   "lng": -104.795
+   "type": "Impaired Person",
+   "lat": 41.14,
+   "lng": -104.73
   },
   {
-   "id": "2026-00067979",
-   "at": "2026-12-25T19:24:59.000",
+   "id": "2026-00068147",
+   "at": "2026-12-26T22:59:03.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
-   "type": "Shots Fired",
-   "lat": 41.155,
-   "lng": -104.745
+   "type": "Backup",
+   "lat": 41.14,
+   "lng": -104.785
   },
   {
-   "id": "2026-00067978",
-   "at": "2026-12-25T18:56:26.000",
+   "id": "2026-00068146",
+   "at": "2026-12-26T22:58:50.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.155,
+   "lng": -104.73
+  },
+  {
+   "id": "2026-00042049",
+   "at": "2026-12-26T22:56:56.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Domestic Verbal",
+   "lat": 41.1,
+   "lng": -104.395
+  },
+  {
+   "id": "2026-00068144",
+   "at": "2026-12-26T22:48:06.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Motorist Assist",
+   "lat": 41.15,
+   "lng": -104.735
+  },
+  {
+   "id": "2026-00042048",
+   "at": "2026-12-26T22:39:45.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Suspicious Person",
+   "lat": 41.15,
+   "lng": -104.69
+  },
+  {
+   "id": "2026-00068143",
+   "at": "2026-12-26T22:37:58.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
    "type": "Security Check",
@@ -23536,193 +23290,445 @@
    "lng": -104.755
   },
   {
-   "id": "2026-00067976",
-   "at": "2026-12-25T18:50:37.000",
+   "id": "2026-00068145",
+   "at": "2026-12-26T22:33:02.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
-   "type": "Suspicious Circumstances",
-   "lat": 41.105,
-   "lng": -104.81
-  },
-  {
-   "id": "2026-00041990",
-   "at": "2026-12-25T18:46:38.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.105,
-   "lng": -104.79
-  },
-  {
-   "id": "2026-00041989",
-   "at": "2026-12-25T18:43:12.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.105,
-   "lng": -104.79
-  },
-  {
-   "id": "2026-00067975",
-   "at": "2026-12-25T18:28:07.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Man Down",
-   "lat": 41.13,
-   "lng": -104.825
-  },
-  {
-   "id": "2026-00041988",
-   "at": "2026-12-25T18:23:59.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Security Check",
-   "lat": 41.14,
-   "lng": -104.705
-  },
-  {
-   "id": "2026-00041987",
-   "at": "2026-12-25T18:14:34.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Traffic Stop",
-   "lat": 41.115,
-   "lng": -104.79
-  },
-  {
-   "id": "2026-00067973",
-   "at": "2026-12-25T18:14:15.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Larceny",
-   "lat": 41.14,
-   "lng": -104.77
-  },
-  {
-   "id": "2026-00067977",
-   "at": "2026-12-25T18:06:50.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Animal Call",
-   "lat": 41.16,
-   "lng": -104.795
-  },
-  {
-   "id": "2026-00067974",
-   "at": "2026-12-25T17:53:25.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Noise Complaint",
-   "lat": 41.145,
-   "lng": -104.795
-  },
-  {
-   "id": "2026-00067972",
-   "at": "2026-12-25T17:53:15.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Special Detail",
-   "lat": 41.065,
-   "lng": -104.875
-  },
-  {
-   "id": "2026-00067969",
-   "at": "2026-12-25T17:33:09.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Suspicious Circumstances",
+   "type": "Traffic Complaint - Minor",
    "lat": 41.135,
+   "lng": -104.815
+  },
+  {
+   "id": "2026-00042046",
+   "at": "2026-12-26T22:32:22.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Field Interview",
+   "lat": 41.155,
+   "lng": -105.045
+  },
+  {
+   "id": "2026-00068142",
+   "at": "2026-12-26T22:12:56.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.14,
+   "lng": -104.775
+  },
+  {
+   "id": "2026-00042045",
+   "at": "2026-12-26T22:12:37.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.14,
    "lng": -104.76
   },
   {
-   "id": "2026-00067987",
-   "at": "2026-12-25T17:24:31.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Larceny",
-   "lat": 41.16,
-   "lng": -104.78
-  },
-  {
-   "id": "2026-00067968",
-   "at": "2026-12-25T17:23:50.000",
+   "id": "2026-00068141",
+   "at": "2026-12-26T22:08:22.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
    "type": "Domestic Physical",
-   "lat": 41.155,
-   "lng": -104.725
+   "lat": 41.14,
+   "lng": -104.8
   },
   {
-   "id": "2026-00067967",
-   "at": "2026-12-25T17:23:23.000",
+   "id": "2026-00042050",
+   "at": "2026-12-26T21:56:51.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Harassment",
+   "lat": 41.1,
+   "lng": -104.81
+  },
+  {
+   "id": "2026-00068140",
+   "at": "2026-12-26T21:53:28.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
-   "type": "Field Interview",
+   "type": "Security Check",
+   "lat": 41.1,
+   "lng": -104.85
+  },
+  {
+   "id": "2026-00068139",
+   "at": "2026-12-26T21:51:18.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.14,
+   "lng": -104.795
+  },
+  {
+   "id": "2026-00068137",
+   "at": "2026-12-26T21:36:43.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
    "lat": 41.13,
-   "lng": -104.82
+   "lng": -104.795
   },
   {
-   "id": "2026-00067966",
-   "at": "2026-12-25T16:57:54.000",
+   "id": "2026-00068136",
+   "at": "2026-12-26T21:35:19.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
-   "type": "Domestic Physical",
-   "lat": 41.18,
-   "lng": -104.785
+   "type": "Compliance",
+   "lat": 41.175,
+   "lng": -104.83
   },
   {
-   "id": "2026-00067965",
-   "at": "2026-12-25T16:55:02.000",
-   "agency": "Cheyenne Police Department - WY0110100",
-   "layer": "Incidents",
-   "type": "Suspicious Person",
-   "lat": 41.13,
-   "lng": -104.78
-  },
-  {
-   "id": "2026-00067964",
-   "at": "2026-12-25T16:54:55.000",
-   "agency": "Cheyenne Police Department - WY0110100",
+   "id": "2026-00042044",
+   "at": "2026-12-26T21:27:32.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
    "layer": "Incidents",
    "type": "Traffic Stop",
    "lat": 41.135,
    "lng": -104.815
   },
   {
-   "id": "2026-00041983",
-   "at": "2026-12-25T16:54:51.000",
+   "id": "2026-00068135",
+   "at": "2026-12-26T21:25:42.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.17,
+   "lng": -104.82
+  },
+  {
+   "id": "2026-00068134",
+   "at": "2026-12-26T21:24:04.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Security Check",
+   "lat": 41.145,
+   "lng": -104.8
+  },
+  {
+   "id": "2026-00042043",
+   "at": "2026-12-26T21:20:17.000",
    "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Suspicious Circumstances",
+   "lat": 41.155,
+   "lng": -105.24
+  },
+  {
+   "id": "2026-00068133",
+   "at": "2026-12-26T21:20:00.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.16,
+   "lng": -104.805
+  },
+  {
+   "id": "2026-00068131",
+   "at": "2026-12-26T21:14:21.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.16,
+   "lng": -104.795
+  },
+  {
+   "id": "2026-00068138",
+   "at": "2026-12-26T21:13:44.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Animal Call",
+   "lat": 41.15,
+   "lng": -104.81
+  },
+  {
+   "id": "2026-00068132",
+   "at": "2026-12-26T21:13:12.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Suspicious Vehicle",
+   "lat": 41.14,
+   "lng": -104.795
+  },
+  {
+   "id": "2026-00068130",
+   "at": "2026-12-26T21:03:23.000",
+   "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
    "type": "Security Check",
    "lat": 41.185,
    "lng": -104.83
   },
   {
-   "id": "2026-00041982",
-   "at": "2026-12-25T16:43:09.000",
-   "agency": "Laramie County Sheriff's Department - WY0110000",
-   "layer": "Incidents",
-   "type": "Assist",
-   "lat": 41.215,
-   "lng": -104.8
-  },
-  {
-   "id": "2026-00067963",
-   "at": "2026-12-25T16:26:48.000",
+   "id": "2026-00068129",
+   "at": "2026-12-26T20:55:18.000",
    "agency": "Cheyenne Police Department - WY0110100",
    "layer": "Incidents",
-   "type": "Runaway",
+   "type": "Compliance",
+   "lat": 41.16,
+   "lng": -104.795
+  },
+  {
+   "id": "2026-00042047",
+   "at": "2026-12-26T20:53:28.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Larceny",
+   "lat": 41.16,
+   "lng": -104.66
+  },
+  {
+   "id": "2026-00068128",
+   "at": "2026-12-26T20:45:11.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Behavioral Problems",
    "lat": 41.14,
+   "lng": -104.75
+  },
+  {
+   "id": "2026-00068127",
+   "at": "2026-12-26T20:33:36.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Supplemental",
+   "lat": 41.18,
+   "lng": -104.82
+  },
+  {
+   "id": "2026-00068126",
+   "at": "2026-12-26T20:32:53.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.16,
+   "lng": -104.795
+  },
+  {
+   "id": "2026-00068124",
+   "at": "2026-12-26T20:23:49.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.16,
+   "lng": -104.765
+  },
+  {
+   "id": "2026-00042041",
+   "at": "2026-12-26T20:23:03.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.125,
+   "lng": -104.805
+  },
+  {
+   "id": "2026-00068125",
+   "at": "2026-12-26T20:22:47.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "911 Hang Up",
+   "lat": 41.145,
+   "lng": -104.75
+  },
+  {
+   "id": "2026-00068123",
+   "at": "2026-12-26T20:20:38.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Security Check",
+   "lat": 41.105,
+   "lng": -104.81
+  },
+  {
+   "id": "2026-00068122",
+   "at": "2026-12-26T20:18:12.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Traffic Complaint - Serious",
+   "lat": 41.16,
+   "lng": -104.78
+  },
+  {
+   "id": "2026-00068121",
+   "at": "2026-12-26T20:17:19.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.145,
+   "lng": -104.755
+  },
+  {
+   "id": "2026-00042040",
+   "at": "2026-12-26T20:12:43.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.1,
+   "lng": -104.79
+  },
+  {
+   "id": "2026-00068120",
+   "at": "2026-12-26T20:12:08.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Security Check",
+   "lat": 41.18,
+   "lng": -104.825
+  },
+  {
+   "id": "2026-00068119",
+   "at": "2026-12-26T20:10:31.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.145,
    "lng": -104.77
   },
   {
-   "id": "2026-00041984",
-   "at": "2026-12-25T16:23:29.000",
+   "id": "2026-00068118",
+   "at": "2026-12-26T20:02:17.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.145,
+   "lng": -104.8
+  },
+  {
+   "id": "2026-00068117",
+   "at": "2026-12-26T19:54:03.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.145,
+   "lng": -104.8
+  },
+  {
+   "id": "2026-00068116",
+   "at": "2026-12-26T19:46:37.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.14,
+   "lng": -104.79
+  },
+  {
+   "id": "2026-00068115",
+   "at": "2026-12-26T19:39:25.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.14,
+   "lng": -104.815
+  },
+  {
+   "id": "2026-00068114",
+   "at": "2026-12-26T19:34:21.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Supplemental",
+   "lat": 41.175,
+   "lng": -104.825
+  },
+  {
+   "id": "2026-00042042",
+   "at": "2026-12-26T19:30:39.000",
    "agency": "Laramie County Sheriff's Department - WY0110000",
    "layer": "Incidents",
-   "type": "Fraud\\Forgery",
-   "lat": 41.24,
+   "type": "Animal Call",
+   "lat": 41.105,
+   "lng": -104.795
+  },
+  {
+   "id": "2026-00042038",
+   "at": "2026-12-26T19:29:12.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.115,
    "lng": -104.805
+  },
+  {
+   "id": "2026-00068112",
+   "at": "2026-12-26T19:26:25.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.135,
+   "lng": -104.81
+  },
+  {
+   "id": "2026-00068113",
+   "at": "2026-12-26T19:26:22.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Suspicious Person",
+   "lat": 41.14,
+   "lng": -104.805
+  },
+  {
+   "id": "2026-00068111",
+   "at": "2026-12-26T19:20:03.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.135,
+   "lng": -104.815
+  },
+  {
+   "id": "2026-00068110",
+   "at": "2026-12-26T19:18:47.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Suspicious Person",
+   "lat": 41.14,
+   "lng": -104.815
+  },
+  {
+   "id": "2026-00042037",
+   "at": "2026-12-26T19:18:47.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Suspicious Person",
+   "lat": 41.14,
+   "lng": -104.815
+  },
+  {
+   "id": "2026-00068109",
+   "at": "2026-12-26T19:12:32.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.13,
+   "lng": -104.82
+  },
+  {
+   "id": "2026-00042036",
+   "at": "2026-12-26T19:05:18.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Traffic Stop",
+   "lat": 41.13,
+   "lng": -104.83
+  },
+  {
+   "id": "2026-00068108",
+   "at": "2026-12-26T18:58:16.000",
+   "agency": "Cheyenne Police Department - WY0110100",
+   "layer": "Incidents",
+   "type": "Compliance",
+   "lat": 41.135,
+   "lng": -104.815
+  },
+  {
+   "id": "2026-00042035",
+   "at": "2026-12-26T18:54:34.000",
+   "agency": "Laramie County Sheriff's Department - WY0110000",
+   "layer": "Incidents",
+   "type": "Animal Call",
+   "lat": 41.11,
+   "lng": -104.8
   }
  ],
  "completeness": {
@@ -23741,8 +23747,8 @@
  "sampleDescription": "Most recent 60 located records returned by the publisher's public pin endpoint; subject to the stated refresh delay.",
  "recordCoverage": {
   "start": "2023-01-01",
-  "end": "2026-12-25",
-  "days": 1455,
+  "end": "2026-12-26",
+  "days": 1456,
   "source": "record-level details.json pull"
  }
 }
