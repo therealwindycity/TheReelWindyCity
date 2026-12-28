@@ -16,7 +16,7 @@ import {
 } from "@/lib/wyoming-ecosystem";
 
 const canonical = siteUrl("hub/wyoming/");
-const description = "Every Wyoming county and incorporated municipality, plotted by the public site it actually publishes and by how Cheyenne’s meeting tactics have to change there.";
+const description = "Every Wyoming county and incorporated municipality, plotted by the public site it publishes and the format it publishes in.";
 
 export const metadata: Metadata = {
   title: "Wyoming Government Ecosystem",
@@ -76,18 +76,18 @@ export default function WyomingEcosystemPage() {
         <div>
           <p className="gov-kicker"><span className="gov-kicker-dot" /> STATEWIDE · {ECOSYSTEM_CAPTURED} CATALOG</p>
           <h1 id="wyoming-eco-title">Wyoming’s governments are not one Granicus table.</h1>
-          <p>Cheyenne’s watcher reads one publisher. A daily job now checks the other 22 counties and 98 municipalities on their own doors. It fetches a calibrated page, checks a pinned county host, or records the government and does not guess a URL.</p>
+          <p>This catalog plots every county and municipality by the public site it actually publishes — an agenda system, a clerk’s page, a packet file, or no confirmed site at all — and records the format each one uses.</p>
           <div className="gov-hero-actions">
             <a className="gov-button gov-button-primary" href={asset("hub/wyoming/entities/")}>List every entity <ArrowRight size={15} aria-hidden="true" /></a>
-            <a className="gov-button gov-button-light" href={asset("hub/wyoming/architecture/")}>See the tactic differences <ArrowUpRight size={14} aria-hidden="true" /></a>
+            <a className="gov-button gov-button-light" href={asset("hub/wyoming/architecture/")}>See the publishing formats <ArrowUpRight size={14} aria-hidden="true" /></a>
             <a className="gov-button gov-button-outline" href={asset("maps/wyoming-government-sites.geojson")}>Download the site map <ArrowUpRight size={14} aria-hidden="true" /></a>
           </div>
         </div>
         <div className="eco-stat-board" aria-label="Catalog counts">
           <div><strong>{stats.counties}</strong><span>counties</span></div>
           <div><strong>{stats.municipalities}</strong><span>cities and towns</span></div>
-          <div><strong>{stats.live}</strong><span>live watcher</span></div>
-          <div><strong>{stats.specified}</strong><span>municipal surfaces on the daily watch</span></div>
+          <div><strong>{stats.major}</strong><span>larger municipalities</span></div>
+          <div><strong>{stats.withWebsite}</strong><span>governments with a published site</span></div>
           <div><strong>{stats.noWebsite}</strong><span>municipalities with no confirmed site</span></div>
           <div><strong>{stats.hostDriftCounties}</strong><span>counties with more than one published host</span></div>
         </div>
@@ -107,18 +107,18 @@ export default function WyomingEcosystemPage() {
       <section className="eco-arch-grid" aria-label="Observed architecture families">
         {observed.map((item) => (
           <article key={item.id} className={`eco-arch-card eco-arch-${item.id}`}>
-            <p className="gov-kicker">{item.watcher === "live" ? "LIVE" : "DAILY WATCH"}</p>
+            <p className="gov-kicker">"PUBLISHING FORMAT"</p>
             <h3>{item.name}</h3>
             <p>{item.summary}</p>
             <small>{MUNICIPALITIES.filter((place) => place.architectureId === item.id).map((place) => place.name).join(" · ") || "No municipality assigned."}</small>
           </article>
         ))}
         <article className="eco-arch-card eco-arch-unobserved">
-          <p className="gov-kicker">FAIL CLOSED</p>
+          <p className="gov-kicker">NO SITE CONFIRMED</p>
           <h3>{architectureById("unobserved").name}</h3>
           <p>{architectureById("unobserved").summary}</p>
-          <small>{stats.failClosed - stats.counties} municipalities are recorded and not fetched. Every county clerk host is checked daily. Commission software is still not parsed.</small>
-          <a href={asset("hub/wyoming/architecture/")}>What the daily job will not fetch <ArrowRight size={13} aria-hidden="true" /></a>
+          <small>{stats.failClosed - stats.counties} municipalities have no confirmed posting site in this catalog.</small>
+          <a href={asset("hub/wyoming/architecture/")}>About these formats <ArrowRight size={13} aria-hidden="true" /></a>
         </article>
       </section>
 

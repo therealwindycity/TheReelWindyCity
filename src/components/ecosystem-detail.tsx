@@ -38,7 +38,7 @@ export function TacticMirror({ architectureId, status }: { architectureId: Archi
     <section className="eco-tactic" aria-labelledby={headingId}>
       <div className="gov-section-heading">
         <div>
-          <p className="gov-kicker">CHEYENNE TACTIC · LOCAL DIFFERENCE</p>
+          <p className="gov-kicker">PUBLISHING FORMAT</p>
           <h2 id={headingId}>{profile.name}</h2>
         </div>
         <p>{statusLabel(status)}. {profile.summary}</p>
@@ -49,8 +49,8 @@ export function TacticMirror({ architectureId, status }: { architectureId: Archi
             <span>{String(index + 1).padStart(2, "0")}</span>
             <div>
               <h3>{step.name}</h3>
-              <p><strong>Cheyenne. </strong>{step.cheyenne}</p>
-              <p><strong>Here. </strong>{step.here}</p>
+              <p><strong>General. </strong>{step.cheyenne}</p>
+              <p><strong>This format. </strong>{step.here}</p>
             </div>
           </li>
         ))}

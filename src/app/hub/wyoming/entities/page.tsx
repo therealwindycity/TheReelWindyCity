@@ -4,6 +4,7 @@ import { EcosystemDisclaimer } from "@/components/ecosystem-detail";
 import { asset } from "@/lib/civic-data";
 import { SITE_NAME, siteUrl } from "@/lib/site-config";
 import {
+  architectureById,
   COUNTIES,
   COUNTY_OFFICES,
   ECOSYSTEM_CAPTURED,
@@ -11,12 +12,11 @@ import {
   placesInCounty,
   populationLabel,
   seatOf,
-  statusLabel,
   verificationLabel,
 } from "@/lib/wyoming-ecosystem";
 
 const canonical = siteUrl("hub/wyoming/entities/");
-const description = "Directory of all 23 Wyoming counties and 99 incorporated municipalities, with clerk and city contacts, public sites, and the architecture label for each.";
+const description = "Directory of all 23 Wyoming counties and 99 incorporated municipalities, with clerk and city contacts, public sites, and the posting format recorded for each.";
 
 export const metadata: Metadata = {
   title: "Wyoming City and County Directory",
@@ -73,7 +73,7 @@ export default function WyomingEntitiesPage() {
                     <th scope="col">Directory figure</th>
                     <th scope="col">Phone</th>
                     <th scope="col">Site</th>
-                    <th scope="col">Architecture</th>
+                    <th scope="col">Posting format</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -84,7 +84,7 @@ export default function WyomingEntitiesPage() {
                       <td>{populationLabel(place)}</td>
                       <td>{place.phone ?? "—"}</td>
                       <td>{place.website ? <a href={place.website.url}>{place.website.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</a> : "None confirmed"}</td>
-                      <td>{statusLabel(place.tacticStatus)}</td>
+                      <td>{architectureById(place.architectureId).name}</td>
                     </tr>
                   ))}
                 </tbody>

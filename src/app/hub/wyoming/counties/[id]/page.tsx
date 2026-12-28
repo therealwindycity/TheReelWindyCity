@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const county = load(id);
   if (!county) return {};
   const title = `${county.name} County government`;
-  const description = `${county.name} County, Wyoming: clerk contact, incorporated municipalities, and why Cheyenne’s Granicus watcher is not attached.`;
+  const description = `${county.name} County, Wyoming: clerk contact, incorporated municipalities, and the county’s own published site.`;
   const canonical = siteUrl(`hub/wyoming/counties/${county.id}/`);
   return {
     title,

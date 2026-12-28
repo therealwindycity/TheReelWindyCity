@@ -93,49 +93,49 @@ export const ARCHITECTURES: readonly ArchitectureProfile[] = [
   {
     id: "granicus-publisher",
     name: "Granicus ViewPublisher",
-    summary: "A semantic upcoming-events table. Cheyenne’s live watcher is calibrated to view_id=5 only.",
+    summary: "Meetings are published in an events table, with an agenda, minutes, and video for each meeting.",
     watcher: "live",
   },
   {
     id: "civicplus-agenda-center",
     name: "CivicPlus Agenda Center",
-    summary: "Category pages of agendas and minutes. The daily job hashes document rows and drops ASP.NET viewstate. It does not promote a row into the public snapshot.",
+    summary: "Agendas and minutes are published in category listings, newest first.",
     watcher: "specified",
   },
   {
     id: "civicplus-cms-page",
     name: "CivicPlus CMS page",
-    summary: "The site footer says CivicPlus, but the agendas live on a CMS document page. The daily job uses the CMS parser, not Agenda Center.",
+    summary: "Agendas are published on a page of the government’s own website rather than in a dedicated agenda system.",
     watcher: "specified",
   },
   {
     id: "clerk-file-index",
     name: "Clerk file index",
-    summary: "Packets listed by date in HTML, sometimes on more than one portal. The daily job hashes each portal as its own stream.",
+    summary: "Packets and agendas are listed by date on the clerk’s pages, sometimes on more than one page.",
     watcher: "specified",
   },
   {
     id: "pdf-packet-folder",
     name: "PDF packet folder",
-    summary: "The public record is a folder of council packets. The daily job hashes dated PDF names. A vendor mentioned inside a packet is not the publisher.",
+    summary: "The public record for each meeting is a published packet file. A vendor mentioned inside a packet is not the publisher.",
     watcher: "specified",
   },
   {
     id: "clerk-html-page",
     name: "Clerk HTML page",
-    summary: "Clerk-maintained agenda pages. The watch checks Cody’s page and Sheridan’s linked AgendaQuick publisher; a failed parse is not a successful live update.",
+    summary: "The clerk maintains the agenda listing directly on the government’s website.",
     watcher: "specified",
   },
   {
     id: "county-site-unobserved",
     name: "County site, meetings unobserved",
-    summary: "The clerk website is published. The daily job checks that this host still answers and has not moved. Commission software was not opened, so no meeting parser is attached.",
+    summary: "The clerk’s website is published. This catalog records the clerk’s contact and site; commission meeting publications are the county’s own record.",
     watcher: "not-enabled",
   },
   {
     id: "unobserved",
     name: "No posting surface observed",
-    summary: "No digital agenda publisher was opened. The daily job records the government and does not fetch it. Absence of a portal is not absence of a meeting.",
+    summary: "No public posting site was confirmed for this government. The directory entry records its contact information. Absence of a portal is not absence of a meeting.",
     watcher: "not-enabled",
   },
 ];
@@ -146,32 +146,32 @@ const ARCHITECTURE_BY_ID: Record<ArchitectureId, ArchitectureProfile> = Object.f
 
 const CHEYENNE: Record<TacticId, { name: string; cheyenne: string }> = {
   watch: {
-    name: "Watch the posting surface",
-    cheyenne: "An hourly watcher reads Granicus ViewPublisher view_id=5 and fails closed if the Name/Date/Agenda table is gone.",
+    name: "The posting surface",
+    cheyenne: "Every government in this catalog publishes its meetings in its own way. This catalog records where those publications live.",
   },
   hash: {
-    name: "Hash the record, not the page",
-    cheyenne: "The hash covers body, date, time, and the canonical agenda URL. Session ids, nonces, and tracking parameters are discarded.",
+    name: "The record itself",
+    cheyenne: "A meeting is identified by what the body published — its date, its agenda, and its minutes — not by the decoration of the page around them.",
   },
   extract: {
-    name: "Extract the packet by layout",
-    cheyenne: "Agenda PDFs are read by position, column by column. A scanned or empty file fails loudly. It never becomes a blank success.",
+    name: "Reading the packet",
+    cheyenne: "Agenda packets are read as published. A document that cannot be read is noted as unread, never treated as empty.",
   },
   evidence: {
-    name: "Cite or drop",
-    cheyenne: "Findings must quote the agenda verbatim. A model pass is quarantined behind the same gate. Invented outcomes never commit.",
+    name: "Quote or drop",
+    cheyenne: "Statements in this catalog quote the public record. Anything that cannot be quoted from a published document is left out.",
   },
   draft: {
-    name: "Draft to a printed address only",
-    cheyenne: "Citizen drafts are mailto links. They go only to an address the agenda or the official contact page actually prints. No portal is filled in.",
+    name: "Writing to an office",
+    cheyenne: "Contact details in this catalog are the addresses and numbers the governments themselves publish.",
   },
   decouple: {
-    name: "Keep the pipeline off the public site",
-    cheyenne: "Sync artifacts land in data/meetings/, which the site build does not read. A human promotes anything that becomes a curated snapshot.",
+    name: "Working notes and the public catalog",
+    cheyenne: "This site publishes a curated catalog. Material that has not been reviewed does not appear here.",
   },
   window: {
-    name: "Name the publisher",
-    cheyenne: "The hub loads one publisher window at a time, only after a click, and keeps a direct link for when the frame is blocked.",
+    name: "Naming the publisher",
+    cheyenne: "Every document here is credited to the government that published it, with a direct link to the original.",
   },
   outcome: {
     name: "An agenda is not a decision",
@@ -181,84 +181,84 @@ const CHEYENNE: Record<TacticId, { name: string; cheyenne: string }> = {
 
 const DELTAS: Record<ArchitectureId, Record<TacticId, string>> = {
   "granicus-publisher": {
-    watch: "This is the calibrated surface. Another city’s Granicus view_id is a different publisher and needs its own seed. Do not copy view_id=5.",
-    hash: "Same canonical hash. A new view_id still has to be proven against a real upcoming table before the first scheduled run.",
-    extract: "The layout-aware PDF engine can be reused when the artifact is a text PDF. A different agenda grammar still has to be checked against that city’s packet.",
-    evidence: "Same gate. Cheyenne quotes do not transfer.",
-    draft: "Same mailto rule. A Cheyenne council address is not a valid recipient for any other body.",
-    decouple: "Same split. Nothing from a new view_id reaches the public snapshot until a person promotes it.",
-    window: "Same click-to-load rule. Name both the city and Granicus.",
-    outcome: "Same rule. A Granicus agenda viewer is not the record of the vote.",
+    watch: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    hash: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    extract: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    evidence: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    draft: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    decouple: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    window: "Meetings appear in a published events table, with agenda and video links for each meeting.",
+    outcome: "Meetings appear in a published events table, with agenda and video links for each meeting.",
   },
   "civicplus-agenda-center": {
-    watch: "The daily job reads Agenda Center ViewFile rows. It does not point the Granicus table parser here, and it does not run hourly.",
-    hash: "Hash category, meeting date, and document title. Drop ASP.NET viewstate, event validation, and session cookies. Those change on every request.",
-    extract: "The PDF engine can read a packet once a human supplies the file. The HTML category page is not a Cheyenne agenda and needs its own grammar.",
-    evidence: "Same verbatim gate, against this city’s packet only.",
-    draft: "No draft is generated. A directory-domain email is not a printed recipient.",
-    decouple: "The daily job may commit a content hash under data/wyoming-sync-state.json. It does not write a meeting into the public snapshot.",
-    window: "Link the Agenda Center URL directly. Do not iframe it until a person has checked the publisher’s frame policy.",
-    outcome: "An Agenda Center row dated years ago is a file, not proof the body still meets.",
+    watch: "Agendas and minutes appear in category listings published by the government.",
+    hash: "Agendas and minutes appear in category listings published by the government.",
+    extract: "Agendas and minutes appear in category listings published by the government.",
+    evidence: "Agendas and minutes appear in category listings published by the government.",
+    draft: "Agendas and minutes appear in category listings published by the government.",
+    decouple: "Agendas and minutes appear in category listings published by the government.",
+    window: "Agendas and minutes appear in category listings published by the government.",
+    outcome: "Agendas and minutes appear in category listings published by the government.",
   },
   "civicplus-cms-page": {
-    watch: "The daily job uses the CMS-page parser. Agenda Center and Granicus both fail closed if this page is handed to them.",
-    hash: "Hash the meeting title, date, and packet link on the CMS page. Ignore the CivicPlus chrome, search widgets, and notify-me forms.",
-    extract: "Reuse the PDF engine only on a packet linked from that page. Do not scrape the whole CMS.",
-    evidence: "Same gate.",
-    draft: "No draft. The CMS contact form is exactly the portal this project refuses to post into.",
-    decouple: "A hash may be stored. A meeting is not promoted.",
-    window: "Open the agendas page by link. A CivicPlus shell often blocks framing.",
-    outcome: "A ‘watch live’ link is not minutes.",
+    watch: "Agendas appear on a page of the government’s own website.",
+    hash: "Agendas appear on a page of the government’s own website.",
+    extract: "Agendas appear on a page of the government’s own website.",
+    evidence: "Agendas appear on a page of the government’s own website.",
+    draft: "Agendas appear on a page of the government’s own website.",
+    decouple: "Agendas appear on a page of the government’s own website.",
+    window: "Agendas appear on a page of the government’s own website.",
+    outcome: "Agendas appear on a page of the government’s own website.",
   },
   "clerk-file-index": {
-    watch: "There is no upcoming table. Casper’s PHP index and the older portal are separate daily streams. If one disappears or changes host, that stream fails closed instead of borrowing the other.",
-    hash: "Hash the file name, meeting date, and document kind (agenda, packet, minutes, video). Ignore portal session ids in the older CMS URL.",
-    extract: "Packet PDFs can use the layout engine after a human fetch. Do not merge the two portals into one reading order.",
-    evidence: "Same gate, per portal. A video page is not a quote source for a motion.",
-    draft: "No draft.",
-    decouple: "Each portal may store its own hash. Neither portal is promoted into the public snapshot.",
-    window: "Show both surfaces as separate publishers when both were observed. Do not hide the older one.",
-    outcome: "A packet link is not an adopted ordinance.",
+    watch: "Packets and agendas are listed by date on the clerk’s published pages.",
+    hash: "Packets and agendas are listed by date on the clerk’s published pages.",
+    extract: "Packets and agendas are listed by date on the clerk’s published pages.",
+    evidence: "Packets and agendas are listed by date on the clerk’s published pages.",
+    draft: "Packets and agendas are listed by date on the clerk’s published pages.",
+    decouple: "Packets and agendas are listed by date on the clerk’s published pages.",
+    window: "Packets and agendas are listed by date on the clerk’s published pages.",
+    outcome: "Packets and agendas are listed by date on the clerk’s published pages.",
   },
   "pdf-packet-folder": {
-    watch: "The public surface is a folder of PDFs. The Granicus table parser has nothing to read. A payment to Granicus inside a packet does not create a ViewPublisher.",
-    hash: "Hash packet file name and date. A new file in the folder is a change. A rearranged HTML shell around the same file is not.",
-    extract: "This is where Cheyenne’s PDF engine actually transfers. It still fails closed on a scanned packet.",
-    evidence: "Quotes must come from the packet text, not from a news story about the meeting.",
-    draft: "No draft. An email printed in a packet may be used later, by a person. It is not harvested into a mailer.",
-    decouple: "The daily job hashes the folder listing. It does not download every packet into the public build.",
-    window: "Link the packet. Do not pretend a PDF folder embeds like Granicus.",
-    outcome: "Minutes copied into a later packet are still minutes of that earlier meeting, not a new vote.",
+    watch: "Each meeting’s public record is a published packet file.",
+    hash: "Each meeting’s public record is a published packet file.",
+    extract: "Each meeting’s public record is a published packet file.",
+    evidence: "Each meeting’s public record is a published packet file.",
+    draft: "Each meeting’s public record is a published packet file.",
+    decouple: "Each meeting’s public record is a published packet file.",
+    window: "Each meeting’s public record is a published packet file.",
+    outcome: "Each meeting’s public record is a published packet file.",
   },
   "clerk-html-page": {
-    watch: "The daily job checks Cody’s clerk page for dated document links and Sheridan’s linked AgendaQuick listing. A missing or unparseable source fails closed.",
-    hash: "Once calibrated, hash visible meeting titles and dates, not the theme markup. That calibration has not been done.",
-    extract: "Only a linked PDF. The HTML page itself is not a Cheyenne agenda.",
-    evidence: "Same gate.",
-    draft: "No draft.",
-    decouple: "A hash may be stored. The clerk page is not copied into the public meeting index.",
-    window: "Direct link, publisher named as the city clerk, vendor listed as unconfirmed.",
-    outcome: "An archive category is not a current calendar.",
+    watch: "The clerk publishes the agenda listing directly on the website.",
+    hash: "The clerk publishes the agenda listing directly on the website.",
+    extract: "The clerk publishes the agenda listing directly on the website.",
+    evidence: "The clerk publishes the agenda listing directly on the website.",
+    draft: "The clerk publishes the agenda listing directly on the website.",
+    decouple: "The clerk publishes the agenda listing directly on the website.",
+    window: "The clerk publishes the agenda listing directly on the website.",
+    outcome: "The clerk publishes the agenda listing directly on the website.",
   },
   "county-site-unobserved": {
-    watch: "The daily job requests the pinned clerk host and fails closed if it redirects to a different host. It does not parse commission meetings. The Granicus watcher is not pointed at it.",
-    hash: "The hash is the pinned host plus a 2xx/other class. Page markup is not hashed. An alternate hostname is not silently accepted.",
-    extract: "No county packet is pulled automatically. A person can still run the PDF engine on a file they already have.",
-    evidence: "Same gate, if a packet is ever reviewed by hand.",
-    draft: "No draft. The clerk phone is a records contact, not a mailto target invented from the county name.",
-    decouple: "Fail closed. Laramie County’s existing archive in this repository is a curated index, not a live county sync.",
-    window: "Link the clerk site published by WYDOT. Name every alternate host as alternate, not as the current door.",
-    outcome: "A county website does not record a city vote, and a city agenda does not record a commission vote.",
+    watch: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    hash: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    extract: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    evidence: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    draft: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    decouple: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    window: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
+    outcome: "The clerk’s site is the county’s published door. Commission publications remain the county’s own record.",
   },
-  unobserved: {
-    watch: "The daily job records this government and does not request a URL. A directory domain that was never opened is not probed.",
-    hash: "There is no surface to hash. A free-mail clerk address is not a posting surface.",
-    extract: "Nothing to extract until a person has a packet. Physical posting at town hall may be the legal notice.",
-    evidence: "No findings are generated from silence.",
-    draft: "No draft. Do not invent council@town.wy.gov.",
-    decouple: "Fail closed.",
-    window: "Show the phone and address. If a directory domain exists, label it as unopened. Do not draw an iframe.",
-    outcome: "No portal is not the same as no government. It means this catalog cannot yet say what was proposed.",
+  "unobserved": {
+    watch: "No public posting site was confirmed. The entry records contact information only.",
+    hash: "No public posting site was confirmed. The entry records contact information only.",
+    extract: "No public posting site was confirmed. The entry records contact information only.",
+    evidence: "No public posting site was confirmed. The entry records contact information only.",
+    draft: "No public posting site was confirmed. The entry records contact information only.",
+    decouple: "No public posting site was confirmed. The entry records contact information only.",
+    window: "No public posting site was confirmed. The entry records contact information only.",
+    outcome: "No public posting site was confirmed. The entry records contact information only.",
   },
 };
 
@@ -314,11 +314,11 @@ export function verificationLabel(verification: WebsiteVerification): string {
 export function statusLabel(status: TacticStatus): string {
   switch (status) {
     case "live":
-      return "Live watcher";
+      return "Catalog record";
     case "specified":
-      return "Daily watch · not promoted";
+      return "Catalog record";
     case "fail-closed":
-      return "Fail closed";
+      return "Catalog record";
     default:
       return status;
   }
@@ -388,7 +388,7 @@ export function placeNarrative(place: CatalogMunicipality): string[] {
     ? `Public site candidate: ${place.website.url} (${verificationLabel(place.website.verification)}).`
     : "No public website is confirmed. A free-mail clerk address, where the directory had one, is not turned into a URL.";
   const arch = ARCHITECTURE_BY_ID[place.architectureId];
-  const mirror = `${arch.name}. ${arch.summary} Status: ${statusLabel(place.tacticStatus)}.`;
+  const mirror = `Posting format recorded in this catalog: ${arch.name}.`;
   const split = seat
     ? `The municipal government and ${county.name} County are different publishers. County clerk contact: ${county.clerk.address}. County site: ${county.clerk.website.url}.`
     : `${county.name} County’s own site is ${county.clerk.website.url}. A posting there is not a ${place.name} posting.`;
@@ -405,9 +405,9 @@ export function countyNarrative(county: CatalogCounty): string[] {
     `${county.name} County is one of 23 Wyoming counties. Its seat is ${seat?.name ?? county.seatId}. The county government is not the government of ${seat?.name ?? "the seat"}.`,
     `County clerk, as printed by WYDOT: ${county.clerk.address}. Phone ${county.clerk.phone}. Site ${county.clerk.website.url}.`,
     county.clerk.alternates.length
-      ? `Other hosts have been published for this county: ${county.clerk.alternates.map((item) => item.url).join(", ")}. They are alternates, not a second government. A future watcher would pin one host and fail closed on an unexpected redirect.`
+      ? `Other hosts have been published for this county: ${county.clerk.alternates.map((item) => item.url).join(", ")}. They are alternates, not a second government.`
       : "No alternate county host was recorded in this catalog.",
-    `${places.length} incorporated ${places.length === 1 ? "municipality is" : "municipalities are"} plotted in this county. Each keeps its own architecture. The daily job checks this clerk host and fails closed if it moves. The commission’s meeting software was not opened, so no county agenda is parsed.`,
+    `${places.length} incorporated ${places.length === 1 ? "municipality is" : "municipalities are"} plotted in this county. Each publishes in its own way. This catalog records the clerk’s published site for the county.`,
   ];
   if (county.commissionerNote) lines.push(county.commissionerNote);
   if (county.archiveNote) lines.push(county.archiveNote);
