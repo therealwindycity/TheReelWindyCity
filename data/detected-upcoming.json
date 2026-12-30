@@ -1,15 +1,22 @@
 {
   "version": 1,
   "ok": true,
-  "discoveredAt": "2026-12-29T20:54:13.197Z",
+  "discoveredAt": "2026-12-30T02:00:36.318Z",
   "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
   "meetings": [
     {
-      "body": "currently-there-are-no-upcoming-events",
-      "bodyLabel": "Currently there are no Upcoming Events",
-      "date": "",
-      "time": "",
-      "agendaUrl": ""
+      "body": "name-public-services-committee",
+      "bodyLabel": "Name, Public Services Committee",
+      "date": "date, jan 4, 2027",
+      "time": "14:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1469&view_id=5"
+    },
+    {
+      "body": "name-finance-committee",
+      "bodyLabel": "Name, Finance Committee",
+      "date": "date, jan 5, 2027",
+      "time": "12:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1468&view_id=5"
     }
   ]
 }
