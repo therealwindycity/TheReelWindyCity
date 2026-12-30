@@ -1,9 +1,23 @@
 {
   "version": 1,
   "ok": true,
-  "discoveredAt": "2026-12-30T02:00:36.318Z",
+  "discoveredAt": "2026-12-30T23:51:20.640Z",
   "sourceUrl": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5&widget=upcoming",
   "meetings": [
+    {
+      "body": "name-sine-die",
+      "bodyLabel": "Name, Sine Die",
+      "date": "date, jan 4, 2027",
+      "time": "13:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1470&view_id=5"
+    },
+    {
+      "body": "name-first-regular-meeting",
+      "bodyLabel": "Name, First Regular Meeting",
+      "date": "date, jan 4, 2027",
+      "time": "13:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1471&view_id=5"
+    },
     {
       "body": "name-public-services-committee",
       "bodyLabel": "Name, Public Services Committee",
