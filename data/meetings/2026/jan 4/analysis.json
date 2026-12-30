@@ -1,0 +1,42 @@
+{
+  "meetingId": "jan 4",
+  "generatedAt": "2026-12-30T02:02:35.536Z",
+  "generatedBy": [
+    "rules-v1",
+    "llm-v1"
+  ],
+  "summary": {
+    "items": 4,
+    "findings": 1,
+    "bySeverity": {
+      "act": 1,
+      "watch": 0,
+      "info": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "final-reading",
+      "severity": "act",
+      "title": "Ordinance on final (3rd) reading — last scheduled opportunity for input",
+      "detail": "Third reading is typically the passage vote. Public comment after this point is drastically less effective; this is the last agenda step where input can change the outcome.",
+      "itemNumbers": [
+        "16",
+        "17"
+      ],
+      "kind": "Ordinance · 3rd reading",
+      "evidence": [
+        {
+          "quote": "16. ORDINANCE – 3rd READING – Amending Section 3.1 of Ordinance No. 3979, the Natural Gas Franchise granted to Cheyenne Light, Fuel and Power Company, to increase the franchise fee from two percent (2%) to two and one-ha",
+          "page": 1
+        },
+        {
+          "quote": "17. ORDINANCE – 3rd READING – Amending Section 3.1 of Ordinance No. 3966, the Electric Franchise granted to Cheyenne Light, Fuel and Power Company, to increase the franchise fee from two percent (2%) to two and one-half ",
+          "page": 1
+        }
+      ],
+      "citation": "Posted agenda, item(s) 16, 17",
+      "generatedBy": "rules-v1"
+    }
+  ]
+}

@@ -1,14 +1,21 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T03:51:00.078Z",
-  "contentHash": "11353c748b39fb30d4becaf8510dafcb1dcf404aa2402fb21675616149acd484",
+  "checkedAt": "2026-12-30T02:02:36.154Z",
+  "contentHash": "dedd80d900b4ff87952139414cf2ab1ccab13a0e06159db67bac660f6a25767b",
   "meetings": [
     {
-      "body": "name-city-council-meeting",
-      "bodyLabel": "Name, City Council Meeting",
-      "date": "in progress open video only in windows media player",
-      "time": "",
-      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1467&view_id=5"
+      "body": "name-public-services-committee",
+      "bodyLabel": "Name, Public Services Committee",
+      "date": "date, jan 4, 2027",
+      "time": "14:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1469&view_id=5"
+    },
+    {
+      "body": "name-finance-committee",
+      "bodyLabel": "Name, Finance Committee",
+      "date": "date, jan 5, 2027",
+      "time": "12:00",
+      "agendaUrl": "https://cheyenne.granicus.com/AgendaViewer.php?event_id=1468&view_id=5"
     }
   ]
 }
