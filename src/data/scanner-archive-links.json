@@ -130,7 +130,7 @@
         "46189"
       ],
       "from": "2026-04-13",
-      "to": "2026-12-30",
+      "to": "2026-12-31",
       "probed": {
         "46189": {
           "empty": [],
@@ -180,16 +180,16 @@
     "perYear": [
       {
         "year": "2020",
-        "socrataLogs": 77,
+        "socrataLogs": 78,
         "incidents": 1,
-        "cases": 76,
+        "cases": 77,
         "linkableLogs": 0
       },
       {
         "year": "2021",
-        "socrataLogs": 429,
+        "socrataLogs": 431,
         "incidents": 3,
-        "cases": 426,
+        "cases": 428,
         "linkableLogs": 0
       },
       {
@@ -222,10 +222,10 @@
       },
       {
         "year": "2026",
-        "socrataLogs": 113503,
-        "incidents": 104669,
-        "cases": 8834,
-        "linkableLogs": 80018
+        "socrataLogs": 113817,
+        "incidents": 104976,
+        "cases": 8841,
+        "linkableLogs": 80332
       }
     ]
   },
