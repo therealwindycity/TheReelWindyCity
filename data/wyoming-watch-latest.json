@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T20:33:10.198Z",
+  "checkedAt": "2027-01-01T20:53:53.069Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -7,7 +7,7 @@
   "warnings": 6,
   "recorded": 91,
   "delegated": 1,
-  "changed": false,
+  "changed": true,
   "structural": 2,
   "results": [
     {
@@ -607,11 +607,11 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "9c0a168e972ea10da8ba4079ecd1694eed50efb2ae24b73b28864175a0fff6af",
-      "records": 598
+      "contentHash": "b4c017afe0c91180e724f9ebbdbc39e02aa3755ca25866a2d6aeab438d88bcca",
+      "records": 601
     },
     {
       "id": "place-cheyenne",
@@ -967,11 +967,11 @@
       "status": 200,
       "finalUrl": "https://www.grwyo.org/AgendaCenter",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "f9954e11975d7496cc51c53545931744506b0b5236583a1ea2e29c576d22e238",
-      "records": 78
+      "contentHash": "1017026abfbeb30ec960d5af4e4feeeeca3f0d8a2ce3ccec64bd36caff8f44f3",
+      "records": 4
     },
     {
       "id": "place-greybull",
@@ -1594,11 +1594,11 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": false,
-      "reason": "unchanged",
+      "changed": true,
+      "reason": "content-changed",
       "structural": false,
-      "contentHash": "0b3ef41e6d24980474c1c1f202e5ca32300d76210b46426a718ccde950a2cbf5",
-      "records": 5
+      "contentHash": "3f3f1ac9f590783a833d426177a503239ccc6991b951ebeb0b5ae4e62658d950",
+      "records": 1
     },
     {
       "id": "place-shoshoni",
