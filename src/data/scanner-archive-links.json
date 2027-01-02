@@ -130,7 +130,7 @@
         "46189"
       ],
       "from": "2026-04-13",
-      "to": "2026-12-31",
+      "to": "2027-01-01",
       "probed": {
         "46189": {
           "empty": [],
@@ -222,10 +222,17 @@
       },
       {
         "year": "2026",
-        "socrataLogs": 113817,
-        "incidents": 104976,
+        "socrataLogs": 113819,
+        "incidents": 104978,
         "cases": 8841,
-        "linkableLogs": 80332
+        "linkableLogs": 80334
+      },
+      {
+        "year": "2027",
+        "socrataLogs": 249,
+        "incidents": 249,
+        "cases": 0,
+        "linkableLogs": 249
       }
     ]
   },
