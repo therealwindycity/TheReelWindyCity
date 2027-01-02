@@ -1,9 +1,44 @@
 {
   "schema": 1,
   "project_credit": "CM",
-  "observed_at": "2027-01-02T10:16:18.322Z",
+  "observed_at": "2027-01-02T10:16:29.614Z",
   "scope": "Workflow metadata, check annotations, and saved official-source check output; no raw logs, independent freshness certification, or coverage certification",
   "workflows": [
+    {
+      "name": "Verify public meeting features",
+      "id": 53283420625,
+      "sha": "2882ff1eb690743ff157056bdee5aca98d98d5e7",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/53283420625",
+      "created_at": "2027-01-02T10:16:13Z",
+      "jobs": [
+        {
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/53283420625/job/165011137775",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify public HTML features for CM",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "annotations": []
+    },
     {
       "name": "Deploy to GitHub Pages",
       "id": 53283036309,
@@ -159,41 +194,6 @@
             },
             {
               "name": "Post Run actions/checkout@v4",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Complete job",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
-        }
-      ],
-      "annotations": []
-    },
-    {
-      "name": "Verify public meeting features",
-      "id": 53238992555,
-      "sha": "5b40a6433bdaae49634c7b10968a1eb0c6de3cad",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/53238992555",
-      "created_at": "2027-01-02T02:58:45Z",
-      "jobs": [
-        {
-          "name": "verify",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/53238992555/job/164869607459",
-          "steps": [
-            {
-              "name": "Set up job",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "name": "Verify public HTML features for CM",
               "status": "completed",
               "conclusion": "success"
             },
