@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T20:53:53.069Z",
+  "checkedAt": "2027-01-02T18:58:22.667Z",
   "governments": 122,
   "surfaces": 123,
   "fetched": 31,
@@ -7,7 +7,7 @@
   "warnings": 6,
   "recorded": 91,
   "delegated": 1,
-  "changed": true,
+  "changed": false,
   "structural": 2,
   "results": [
     {
@@ -607,8 +607,8 @@
       "status": 200,
       "finalUrl": "https://www.casperwy.gov/government/city_council/agendas_minutes.php",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "b4c017afe0c91180e724f9ebbdbc39e02aa3755ca25866a2d6aeab438d88bcca",
       "records": 601
@@ -967,8 +967,8 @@
       "status": 200,
       "finalUrl": "https://www.grwyo.org/AgendaCenter",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "1017026abfbeb30ec960d5af4e4feeeeca3f0d8a2ce3ccec64bd36caff8f44f3",
       "records": 4
@@ -1594,8 +1594,8 @@
       "status": 200,
       "finalUrl": "https://public.destinyhosted.com/agenda_publish.cfm?id=74374&mt=ALL",
       "redirects": [],
-      "changed": true,
-      "reason": "content-changed",
+      "changed": false,
+      "reason": "unchanged",
       "structural": false,
       "contentHash": "3f3f1ac9f590783a833d426177a503239ccc6991b951ebeb0b5ae4e62658d950",
       "records": 1
